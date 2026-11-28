@@ -6883,18 +6883,23 @@ UI: {0}
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Empty" xml:space="preserve">
                 <source>尚未添加自定义地图标记。</source>
+                <target>カスタムマップマーカーはまだ追加されていません。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Export" xml:space="preserve">
                 <source>导出当前列表标记</source>
+                <target>現在のリストのマークをエクスポート</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExportEmpty" xml:space="preserve">
                 <source>当前列表中没有可导出的地图标记。</source>
+                <target>現在のリストには、エクスポート可能なマップマーカーがありません。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExportFailed" xml:space="preserve">
                 <source>导出自定义地图标记失败。</source>
+                <target>カスタムマップマーカーのエクスポートに失敗しました。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Exported" xml:space="preserve">
                 <source>将{count}个地图标记导出到了剪贴板。</source>
+                <target>{count}個のマップマーカーをクリップボードにエクスポートしました。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExtraCommands" xml:space="preserve">
                 <source>额外文本指令</source>
@@ -6903,6 +6908,8 @@ UI: {0}
             <trans-unit id="CustomizeMapMarker-ExtraCommands-Placeholder" xml:space="preserve">
                 <source>输入左键点击此标记时要执行的文本指令，不需要则留空。
 每行输入一条指令。</source>
+                <target>このマークを左クリックした際に実行するテキストコマンドを入力してください。不要な場合は空欄のままにしてください。
+1行につき1つのコマンドを入力します。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Group" xml:space="preserve">
                 <source>分组</source>
@@ -6910,6 +6917,7 @@ UI: {0}
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-IconID" xml:space="preserve">
                 <source>图标唯一标识符</source>
+                <target>アイコンID</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Import" xml:space="preserve">
                 <source>从剪贴板导入</source>
@@ -6917,12 +6925,15 @@ UI: {0}
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ImportFailed" xml:space="preserve">
                 <source>导入自定义地图标记失败。</source>
+                <target>カスタムマップマーカーのインポートに失敗しました。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ImportInvalid" xml:space="preserve">
                 <source>剪贴板中没有有效的自定义地图标记数据。</source>
+                <target>クリップボードに有効なカスタムマップマーカーデータがありません。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Imported" xml:space="preserve">
                 <source>导入了{count}个自定义地图标记。</source>
+                <target>{count}個のカスタムマップマーカーをインポートしました。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-InvalidMap" xml:space="preserve">
                 <source>无效的地图数据</source>
@@ -6942,12 +6953,15 @@ UI: {0}
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-PlacementHint" xml:space="preserve">
                 <source>点击地图以放置自定义标记。</source>
+                <target>地図をクリックして、カスタムマーカーを配置します。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Saved" xml:space="preserve">
                 <source>保存了自定义地图标记。</source>
+                <target>カスタムマップマーカーを保存しました。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-SearchPlaceholder" xml:space="preserve">
                 <source>搜索名称、分组或备注……</source>
+                <target>名前、グループ、または備考を検索……</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-SetFlag" xml:space="preserve">
                 <source>标点</source>
