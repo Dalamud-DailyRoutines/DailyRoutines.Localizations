@@ -3613,9 +3613,11 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardDescription" xml:space="preserve">
                 <source>若当前职业为黑魔法师，自动禁止在“星极火”状态下发动“冰结”与在“灵极冰”状态下发动“火炎”，避免意外退出相关状态。</source>
+                <target>現在のジョブが黒魔道士の場合、「アストラルファイア」状態での「ブリザド」および「アンブラルブリザード」状態での「ファイア」の発動が自動的に禁止され、意図せず各状態が解除されてしまうことを防ぎます。</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardTitle" xml:space="preserve">
                 <source>自动防止退出“星极火”与“灵极冰”状态</source>
+                <target>「アストラルファイア」および「アンブラルブリザード」状態の解除を自動的に防止する</target>
             </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-AutoTryOn" xml:space="preserve">
                 <source>实时试穿</source>
@@ -6845,9 +6847,11 @@ UI: {0}
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AllGroups" xml:space="preserve">
                 <source>全部分组</source>
+                <target>すべてのグループ</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AllMaps" xml:space="preserve">
                 <source>全部区域</source>
+                <target>全区域</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AutoSetFlag" xml:space="preserve">
                 <source>左键点击时自动标点</source>
@@ -6859,6 +6863,7 @@ UI: {0}
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“自定义地图标记一览”界面。</source>
+                <target>「カスタムマップマーカー一覧」画面を開く、または閉じる。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DefaultGroup" xml:space="preserve">
                 <source>未分组</source>
@@ -6866,9 +6871,11 @@ UI: {0}
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DefaultName" xml:space="preserve">
                 <source>标记 {x}, {y}</source>
+                <target>マーク {x}, {y}</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DescriptionPlaceholder" xml:space="preserve">
                 <source>输入此标记的备注。</source>
+                <target>このマークの備考を入力してください。</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DetailsTitle" xml:space="preserve">
                 <source>自定义地图标记</source>
