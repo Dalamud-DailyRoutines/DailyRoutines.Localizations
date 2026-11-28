@@ -3516,30 +3516,38 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PVP" xml:space="preserve">
                 <source>玩家对战</source>
+                <target>PVP</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PartyBuff" xml:space="preserve">
                 <source>团队增益</source>
+                <target>Raid Buffs</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PartyMitigation" xml:space="preserve">
                 <source>团队减伤</source>
+                <target>Party Mitigation</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-SelfBuff" xml:space="preserve">
                 <source>自身增益</source>
+                <target>Self Buffs</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-TargetSupport" xml:space="preserve">
                 <source>单体支援</source>
+                <target>Short Mitigation</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-DetectType" xml:space="preserve">
                 <source>检测目标</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-DisableAll" xml:space="preserve">
                 <source>全部禁用</source>
+                <target>Disable All</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-EnableAll" xml:space="preserve">
                 <source>全部启用</source>
+                <target>Enable All</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-FromSelfOnly" xml:space="preserve">
                 <source>仅限自身来源</source>
+                <target>Applied By Self Only</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Member" xml:space="preserve">
                 <source>队友</source>
@@ -3547,6 +3555,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode" xml:space="preserve">
                 <source>触发条件</source>
+                <target>Trigger</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode-AllMissing" xml:space="preserve">
                 <source>缺少全部状态时阻止</source>
@@ -3565,6 +3574,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Presets" xml:space="preserve">
                 <source>预置规则</source>
+                <target>Master Rules</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-RelatedStatus" xml:space="preserve">
                 <source>关联状态</source>
