@@ -6820,7 +6820,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AddMarker" xml:space="preserve">
                 <source>添加自定义标记</source>
-                <target>Add Marker</target>
+                <target>Add Custom Marker</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AllGroups" xml:space="preserve">
                 <source>全部分组</source>
@@ -6832,7 +6832,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AutoSetFlag" xml:space="preserve">
                 <source>左键点击时自动标点</source>
-                <target>Auto Mark On Left-click</target>
+                <target>Mark On-click</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-CancelPlacement" xml:space="preserve">
                 <source>取消添加</source>
@@ -6853,7 +6853,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DetailsTitle" xml:space="preserve">
                 <source>自定义地图标记</source>
-                <target>Custom Marker</target>
+                <target>Custom Map Marker</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Empty" xml:space="preserve">
                 <source>尚未添加自定义地图标记。</source>
@@ -6905,7 +6905,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ListTitle" xml:space="preserve">
                 <source>自定义地图标记一览</source>
-                <target>Custom Marker List</target>
+                <target>Custom Map Marker List</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-OpenIconBrowser" xml:space="preserve">
                 <source>图标一览</source>
@@ -6913,7 +6913,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-OpenList" xml:space="preserve">
                 <source>标记一览</source>
-                <target>Marker List</target>
+                <target>Map Marker List</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-PlacementHint" xml:space="preserve">
                 <source>点击地图以放置自定义标记。</source>
@@ -6928,11 +6928,11 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-SetFlag" xml:space="preserve">
                 <source>标点</source>
-                <target>Marker</target>
+                <target>Map Marker</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Untitled" xml:space="preserve">
                 <source>未命名标记</source>
-                <target>Untitled Marker</target>
+                <target>Untitled Map Marker</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarkerDescription" xml:space="preserve">
                 <source>支持为“地图”界面添加不限数量的自定义标记，并可备注、分组与批量导入或导出。</source>
