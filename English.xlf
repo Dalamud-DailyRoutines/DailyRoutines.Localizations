@@ -5537,9 +5537,11 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-FrameTime" xml:space="preserve">
                 <source>帧耗时：{ms}毫秒</source>
+                <target>Frame Time: {ms} ms</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Limit" xml:space="preserve">
                 <source>上限：{fps}帧</source>
+                <target>Cap: {fps} FPS</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-OpenAddon" xml:space="preserve">
                 <source>打开帧数限制界面</source>
@@ -5551,6 +5553,7 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Unlimited" xml:space="preserve">
                 <source>无上限</source>
+                <target>Uncapped</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Unpin" xml:space="preserve">
                 <source>取消固定</source>
