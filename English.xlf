@@ -3811,6 +3811,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-AutoRefresh" xml:space="preserve">
                 <source>自动刷新</source>
+                <target>Auto Refresh</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-AutoRefreshTooltip" xml:space="preserve">
                 <source>开启或暂停自动刷新队员招募列表。</source>
@@ -3823,6 +3824,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-OnlyInactive" xml:space="preserve">
                 <source>仅空闲时</source>
+                <target>Only When Idle</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-OnlyInactiveTooltip" xml:space="preserve">
                 <source>操作队员招募列表时会重置刷新计时，以避免打断浏览。</source>
@@ -3832,6 +3834,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderTitle" xml:space="preserve">
                 <source>自动刷新队员招募列表</source>
+                <target>Auto Refresh Party Finder</target>
             </trans-unit>
             <trans-unit id="AutoRefuseTrade-ExtraCommands" xml:space="preserve">
                 <source>额外文本指令 (一行一条)</source>
@@ -4421,6 +4424,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-DetectAbortCondition" xml:space="preserve">
                 <source>修改{retainer}出售的“{item}”价格时遇到意外情况“{abortCondition}”。</source>
+                <target>An exception has occurred while adjusting the price of &quot;{item}&quot; on {retainer}: &quot;{abortCondition}&quot;.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-ManualAdjustPrice-AllSame" xml:space="preserve">
                 <source>修改同类物品价格</source>
@@ -4444,6 +4448,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-PriceAdjustSuccessfully" xml:space="preserve">
                 <source>将{retainer}出售的“{item}”价格由{origPrice}调整为{currentPrice}（{priceMargin}/{priceMarginPercentage}）。</source>
+                <target>The price of &quot;{item}&quot; on {retainer} has been adjusted from {origPrice} to {currentPrice}. ({priceMargin}/{priceMarginPercentage})</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-PriceExpected" xml:space="preserve">
                 <source>预期价格</source>
