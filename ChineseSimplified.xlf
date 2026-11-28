@@ -2613,43 +2613,86 @@
             <trans-unit id="AutoPreserveCollectableTitle" xml:space="preserve">
                 <source>自动确认采集收藏品</source>
             </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Category-ControlAndRaise" xml:space="preserve">
+                <source>控制与复活</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Category-PVP" xml:space="preserve">
+                <source>玩家对战</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Category-PartyBuff" xml:space="preserve">
+                <source>团队增益</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Category-PartyMitigation" xml:space="preserve">
+                <source>团队减伤</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Category-SelfBuff" xml:space="preserve">
+                <source>自身增益</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Category-TargetSupport" xml:space="preserve">
+                <source>单体支援</source>
+            </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-DetectType" xml:space="preserve">
-                <source>检测类型</source>
+                <source>检测目标</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-DisableAll" xml:space="preserve">
+                <source>全部禁用</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-EnableAll" xml:space="preserve">
+                <source>全部启用</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-FromSelfOnly" xml:space="preserve">
+                <source>仅限自身来源</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Member" xml:space="preserve">
                 <source>队友</source>
             </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Mode" xml:space="preserve">
+                <source>触发条件</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Mode-AllMissing" xml:space="preserve">
+                <source>缺少全部状态时阻止</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Mode-AnyPresent" xml:space="preserve">
+                <source>存在任一状态时阻止</source>
+            </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Notification-Prevented" xml:space="preserve">
-                <source>已阻止{0}释放</source>
+                <source>状态受限，无法发动{action}。</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-OverlapThreshold" xml:space="preserve">
-                <source>覆盖时间阈值 (秒)</source>
+                <source>状态剩余时间下限（秒）</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-OverlapThresholdHelp" xml:space="preserve">
-                <source>相关状态剩余时间
-高于阈值时, 禁止使用技能覆盖
-低于阈值时, 允许使用技能覆盖</source>
+                <source>相关状态剩余时间若低于设定下限，则允许发动技能，否则阻止发动。</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Presets" xml:space="preserve">
+                <source>预置规则</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-RelatedStatus" xml:space="preserve">
                 <source>关联状态</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Scope-ActionTarget" xml:space="preserve">
+                <source>技能目标</source>
+            </trans-unit>
+            <trans-unit id="AutoPreventDuplicateStatus-Scope-CurrentTarget" xml:space="preserve">
+                <source>当前目标</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Self" xml:space="preserve">
                 <source>自身</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatusDescription" xml:space="preserve">
-                <source>使用相应技能时, 将自动检测相关状态是否已存在, 以防止团辅/团减等重叠</source>
+                <source>使用技能时检测自身、目标或队友身上的相关状态，可能重复时自动阻止技能发动。</source>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatusTitle" xml:space="preserve">
-                <source>自动防技能重复</source>
+                <source>自动防止技能重复</source>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzard-Notification" xml:space="preserve">
-                <source>已阻止{0}释放</source>
+                <source>状态受限，无法发动{action}。</source>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardDescription" xml:space="preserve">
-                <source>若当前职业为 &quot;{0}&quot;, 则自动禁止在 &quot;{1}&quot; 状态下使用技能 &quot;{2}&quot; 与禁止在 &quot;{3}&quot; 状态下使用技能 &quot;{4}&quot;, 避免意外退出星极火与灵极冰状态</source>
+                <source>若当前职业为黑魔法师，自动禁止在“星极火”状态下发动“冰结”与在“灵极冰”状态下发动“火炎”，避免意外退出相关状态。</source>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardTitle" xml:space="preserve">
-                <source>自动阻止 &quot;火炎&quot; 与 &quot;冰结&quot; 释放</source>
+                <source>自动防止退出“星极火”与“灵极冰”状态</source>
             </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-AutoTryOn" xml:space="preserve">
                 <source>实时试穿</source>
@@ -5041,6 +5084,12 @@
             <trans-unit id="CustomizeMapMarker-AddMarker" xml:space="preserve">
                 <source>添加自定义标记</source>
             </trans-unit>
+            <trans-unit id="CustomizeMapMarker-AllGroups" xml:space="preserve">
+                <source>全部分组</source>
+            </trans-unit>
+            <trans-unit id="CustomizeMapMarker-AllMaps" xml:space="preserve">
+                <source>全部区域</source>
+            </trans-unit>
             <trans-unit id="CustomizeMapMarker-AutoSetFlag" xml:space="preserve">
                 <source>左键点击时自动标点</source>
             </trans-unit>
@@ -5048,64 +5097,65 @@
                 <source>取消添加</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-CommandHelp" xml:space="preserve">
-                <source>打开自定义地图标记一览</source>
+                <source>打开或关闭“自定义地图标记一览”界面。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DefaultGroup" xml:space="preserve">
                 <source>未分组</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DefaultName" xml:space="preserve">
-                <source>标记 {0:F1}, {1:F1}</source>
+                <source>标记 {x}, {y}</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DescriptionPlaceholder" xml:space="preserve">
-                <source>输入此标记的备注</source>
+                <source>输入此标记的备注。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DetailsTitle" xml:space="preserve">
                 <source>自定义地图标记</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Empty" xml:space="preserve">
-                <source>尚未添加自定义地图标记</source>
+                <source>尚未添加自定义地图标记。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Export" xml:space="preserve">
-                <source>导出分组</source>
+                <source>导出当前列表标记</source>
+            </trans-unit>
+            <trans-unit id="CustomizeMapMarker-ExportEmpty" xml:space="preserve">
+                <source>当前列表中没有可导出的地图标记。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExportFailed" xml:space="preserve">
-                <source>导出自定义地图标记失败</source>
+                <source>导出自定义地图标记失败。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Exported" xml:space="preserve">
-                <source>已将当前分组的地图标记导出至剪贴板</source>
+                <source>将{count}个地图标记导出到了剪贴板。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExtraCommands" xml:space="preserve">
                 <source>额外文本指令</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExtraCommands-Placeholder" xml:space="preserve">
-                <source>每行输入一条指令</source>
+                <source>输入左键点击此标记时要执行的文本指令，不需要则留空。
+每行输入一条指令。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Group" xml:space="preserve">
                 <source>分组</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-IconID" xml:space="preserve">
-                <source>图标 ID</source>
+                <source>图标唯一标识符</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Import" xml:space="preserve">
                 <source>从剪贴板导入</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ImportFailed" xml:space="preserve">
-                <source>导入自定义地图标记失败</source>
+                <source>导入自定义地图标记失败。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ImportInvalid" xml:space="preserve">
-                <source>剪贴板中没有有效的自定义地图标记数据</source>
+                <source>剪贴板中没有有效的自定义地图标记数据。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Imported" xml:space="preserve">
-                <source>已导入 {0} 个自定义地图标记</source>
+                <source>导入了{count}个自定义地图标记。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-InvalidMap" xml:space="preserve">
                 <source>无效的地图数据</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ListTitle" xml:space="preserve">
                 <source>自定义地图标记一览</source>
-            </trans-unit>
-            <trans-unit id="CustomizeMapMarker-MarkerCount" xml:space="preserve">
-                <source>共 {0} 个标记</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-OpenIconBrowser" xml:space="preserve">
                 <source>图标一览</source>
@@ -5114,10 +5164,13 @@
                 <source>标记一览</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-PlacementHint" xml:space="preserve">
-                <source>点击地图以放置自定义标记</source>
+                <source>点击地图以放置自定义标记。</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Saved" xml:space="preserve">
-                <source>已保存自定义地图标记</source>
+                <source>保存了自定义地图标记。</source>
+            </trans-unit>
+            <trans-unit id="CustomizeMapMarker-SearchPlaceholder" xml:space="preserve">
+                <source>搜索名称、分组或备注……</source>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-SetFlag" xml:space="preserve">
                 <source>标点</source>
