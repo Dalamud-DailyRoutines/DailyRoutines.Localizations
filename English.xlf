@@ -3537,6 +3537,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-DetectType" xml:space="preserve">
                 <source>检测目标</source>
+                <target>Detection Type</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-DisableAll" xml:space="preserve">
                 <source>全部禁用</source>
@@ -3568,12 +3569,15 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Notification-Prevented" xml:space="preserve">
                 <source>状态受限，无法发动{action}。</source>
+                <target>{action} has been blocked due to status conditions.</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-OverlapThreshold" xml:space="preserve">
                 <source>状态剩余时间下限（秒）</source>
+                <target>Remaining Duration Threshold (seconds)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-OverlapThresholdHelp" xml:space="preserve">
                 <source>相关状态剩余时间若低于设定下限，则允许发动技能，否则阻止发动。</source>
+                <target>Block associated actions if the remaining duration is above the specified threshold.</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Presets" xml:space="preserve">
                 <source>预置规则</source>
@@ -3605,6 +3609,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzard-Notification" xml:space="preserve">
                 <source>状态受限，无法发动{action}。</source>
+                <target>{action} has been blocked due to status conditions.</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardDescription" xml:space="preserve">
                 <source>若当前职业为黑魔法师，自动禁止在“星极火”状态下发动“冰结”与在“灵极冰”状态下发动“火炎”，避免意外退出相关状态。</source>
