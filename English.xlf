@@ -4397,7 +4397,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-CacheCleared" xml:space="preserve">
                 <source>清除了价格缓存。</source>
-                <target>Price cache has been cleared.</target>
+                <target>The price cache has been cleared.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-ClearCache" xml:space="preserve">
                 <source>清除价格缓存</source>
@@ -4412,7 +4412,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-CreateNewBaseOnExisted" xml:space="preserve">
                 <source>以此为基础创建新配置</source>
-                <target>Create Based On Present</target>
+                <target>Create Preset Based On Present</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-DetectAbortCondition" xml:space="preserve">
                 <source>修改{retainer}出售的“{item}”价格时遇到意外情况“{abortCondition}”。</source>
