@@ -4501,6 +4501,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-SortOrder-ItemID" xml:space="preserve">
                 <source>物品唯一标识符</source>
+                <target>Item ID</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-SortOrder-ItemType" xml:space="preserve">
                 <source>物品类型</source>
