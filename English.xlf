@@ -3568,13 +3568,15 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-RelatedStatus" xml:space="preserve">
                 <source>关联状态</source>
-                <target>Related Status</target>
+                <target>Associated Status</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Scope-ActionTarget" xml:space="preserve">
                 <source>技能目标</source>
+                <target>Action Target</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Scope-CurrentTarget" xml:space="preserve">
                 <source>当前目标</source>
+                <target>Current Target</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Self" xml:space="preserve">
                 <source>自身</source>
@@ -6840,6 +6842,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“自定义地图标记一览”界面。</source>
+                <target>to access or hide &quot;Custom Map Marker List&quot;.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DefaultGroup" xml:space="preserve">
                 <source>未分组</source>
