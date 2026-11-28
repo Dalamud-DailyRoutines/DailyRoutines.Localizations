@@ -3837,7 +3837,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderDescription" xml:space="preserve">
                 <source>打开“队员招募”界面后，定期自动刷新列表。</source>
-                <target>Automatically refresh search results of Party Finder at the given interval while browsing. The feature could be configured to refresh only when idle.</target>
+                <target>Automatically refresh search results of Party Finder at the given interval while browsing. The feature can be set to refresh only when idle.</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderTitle" xml:space="preserve">
                 <source>自动刷新队员招募列表</source>
@@ -6824,9 +6824,11 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AllGroups" xml:space="preserve">
                 <source>全部分组</source>
+                <target>All Groups</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AllMaps" xml:space="preserve">
                 <source>全部区域</source>
+                <target>All Zones</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AutoSetFlag" xml:space="preserve">
                 <source>左键点击时自动标点</source>
@@ -6851,7 +6853,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-DetailsTitle" xml:space="preserve">
                 <source>自定义地图标记</source>
-                <target>Custom Map Marker</target>
+                <target>Custom Marker</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Empty" xml:space="preserve">
                 <source>尚未添加自定义地图标记。</source>
@@ -6861,6 +6863,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExportEmpty" xml:space="preserve">
                 <source>当前列表中没有可导出的地图标记。</source>
+                <target>There&apos;s no map marker to export in the list.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExportFailed" xml:space="preserve">
                 <source>导出自定义地图标记失败。</source>
@@ -6917,9 +6920,11 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Saved" xml:space="preserve">
                 <source>保存了自定义地图标记。</source>
+                <target>The custom marker has been saved.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-SearchPlaceholder" xml:space="preserve">
                 <source>搜索名称、分组或备注……</source>
+                <target>Search by name, group or comment.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-SetFlag" xml:space="preserve">
                 <source>标点</source>
@@ -7641,6 +7646,7 @@ If the option is enabled, the tray icon would persistently exist even when the g
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeDescription" xml:space="preserve">
                 <source>新增“天气&amp;时间”用以调节与保存区域内的天气与时间显示，可通过交互“导向地图”界面天气组件或使用“/pdr {command}”指令打开。</source>
+                <target>Provide a dedicated &quot;Time &amp; Weather&quot; interface to edit the time and weather for different zones. The interface can be accessed via the weather widget in the corner of the minimap or the command &quot;/pdr {command}&quot;.</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeTitle" xml:space="preserve">
                 <source>快捷天气时间设置</source>
