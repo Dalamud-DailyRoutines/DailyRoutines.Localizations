@@ -3513,6 +3513,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-ControlAndRaise" xml:space="preserve">
                 <source>控制与复活</source>
+                <target>CC And Revival</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PVP" xml:space="preserve">
                 <source>玩家对战</source>
@@ -3559,9 +3560,11 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode-AllMissing" xml:space="preserve">
                 <source>缺少全部状态时阻止</source>
+                <target>Block If All Status Missing</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode-AnyPresent" xml:space="preserve">
                 <source>存在任一状态时阻止</source>
+                <target>Block If Any Status Active</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Notification-Prevented" xml:space="preserve">
                 <source>状态受限，无法发动{action}。</source>
@@ -3597,6 +3600,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatusTitle" xml:space="preserve">
                 <source>自动防止技能重复</source>
+                <target>Redundant Action Blocker</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzard-Notification" xml:space="preserve">
                 <source>状态受限，无法发动{action}。</source>
