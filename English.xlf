@@ -5526,6 +5526,8 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             <trans-unit id="BetterFPSLimitation-DTR-Tooltip" xml:space="preserve">
                 <source>[左键] 打开帧数限制界面。
 [右键] 打开帧数监测界面。</source>
+                <target>[Left Click] Access Dedicated Panel
+[Right Click] Access Real-time Metrics</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-FastSetFPSLimitation" xml:space="preserve">
                 <source>快速设置</source>
