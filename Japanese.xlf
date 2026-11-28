@@ -3517,31 +3517,39 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PVP" xml:space="preserve">
                 <source>玩家对战</source>
-                <target>PvP</target>
+                <target>対人戦 (PvP)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PartyBuff" xml:space="preserve">
                 <source>团队增益</source>
+                <target>チームバフ</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PartyMitigation" xml:space="preserve">
                 <source>团队减伤</source>
+                <target>チーム全体へのダメージ軽減</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-SelfBuff" xml:space="preserve">
                 <source>自身增益</source>
+                <target>自己バフ</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-TargetSupport" xml:space="preserve">
                 <source>单体支援</source>
+                <target>単体支援</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-DetectType" xml:space="preserve">
                 <source>检测目标</source>
+                <target>検出対象</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-DisableAll" xml:space="preserve">
                 <source>全部禁用</source>
+                <target>すべて無効にする</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-EnableAll" xml:space="preserve">
                 <source>全部启用</source>
+                <target>すべて有効にする</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-FromSelfOnly" xml:space="preserve">
                 <source>仅限自身来源</source>
+                <target>自分が与えたデバフ情報のみ表示する</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Member" xml:space="preserve">
                 <source>队友</source>
@@ -3549,9 +3557,11 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode" xml:space="preserve">
                 <source>触发条件</source>
+                <target>トリガー条件</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode-AllMissing" xml:space="preserve">
                 <source>缺少全部状态时阻止</source>
+                <target>すべての状態が欠けている場合にブロックする</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode-AnyPresent" xml:space="preserve">
                 <source>存在任一状态时阻止</source>
