@@ -3565,18 +3565,23 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Mode-AnyPresent" xml:space="preserve">
                 <source>存在任一状态时阻止</source>
+                <target>いずれかの状態が存在する場合にブロックする</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Notification-Prevented" xml:space="preserve">
                 <source>状态受限，无法发动{action}。</source>
+                <target>状態が制限されているため、{action}を発動できません。</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-OverlapThreshold" xml:space="preserve">
                 <source>状态剩余时间下限（秒）</source>
+                <target>状態の残り時間下限（秒）</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-OverlapThresholdHelp" xml:space="preserve">
                 <source>相关状态剩余时间若低于设定下限，则允许发动技能，否则阻止发动。</source>
+                <target>関連する状態の残り時間が設定下限を下回っている場合はスキルの発動が許可され、そうでない場合は発動が阻止されます。</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Presets" xml:space="preserve">
                 <source>预置规则</source>
+                <target>事前設定ルール</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-RelatedStatus" xml:space="preserve">
                 <source>关联状态</source>
@@ -3584,9 +3589,11 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Scope-ActionTarget" xml:space="preserve">
                 <source>技能目标</source>
+                <target>スキルターゲット</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Scope-CurrentTarget" xml:space="preserve">
                 <source>当前目标</source>
+                <target>現在のターゲット</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Self" xml:space="preserve">
                 <source>自身</source>
@@ -3594,12 +3601,15 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatusDescription" xml:space="preserve">
                 <source>使用技能时检测自身、目标或队友身上的相关状态，可能重复时自动阻止技能发动。</source>
+                <target>スキル使用時に、自身、ターゲット、または味方に付与されている関連状態をチェックし、重複の可能性がある場合はスキルの発動を自動的に阻止します。</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatusTitle" xml:space="preserve">
                 <source>自动防止技能重复</source>
+                <target>スキルの重複を自動的に防止</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzard-Notification" xml:space="preserve">
                 <source>状态受限，无法发动{action}。</source>
+                <target>状態が制限されているため、{action}を発動できません。</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardDescription" xml:space="preserve">
                 <source>若当前职业为黑魔法师，自动禁止在“星极火”状态下发动“冰结”与在“灵极冰”状态下发动“火炎”，避免意外退出相关状态。</source>
