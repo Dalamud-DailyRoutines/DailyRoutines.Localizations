@@ -3818,6 +3818,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-Format" xml:space="preserve">
                 <source>{interval}秒</source>
+                <target>{interval} s</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-IntervalPrompt" xml:space="preserve">
                 <source>请设定自动刷新间隔（秒）。</source>
@@ -3831,6 +3832,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderDescription" xml:space="preserve">
                 <source>打开“队员招募”界面后，定期自动刷新列表。</source>
+                <target>Automatically refresh search results of Party Finder at the given interval while browsing. The feature could be configured to refresh only when idle.</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderTitle" xml:space="preserve">
                 <source>自动刷新队员招募列表</source>
