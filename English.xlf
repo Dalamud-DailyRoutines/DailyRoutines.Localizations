@@ -978,6 +978,7 @@ Blacklist: Skip cutscenes only if the current area is not blacklisted</target>
             </trans-unit>
             <trans-unit id="AutoDisplayIDInformationDescription" xml:space="preserve">
                 <source>自动外显物品、天气、状态、技能、地图与区域唯一标识符信息。</source>
+                <target>Provide internal IDs for items, weather, status, actions, zones and arenas.</target>
             </trans-unit>
             <trans-unit id="AutoDisplayIDInformationTitle" xml:space="preserve">
                 <source>自动显示唯一标识符信息</source>
@@ -7624,22 +7625,26 @@ If the option is enabled, the tray icon would persistently exist even when the g
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Addon-Title" xml:space="preserve">
                 <source>天气&amp;时间</source>
+                <target>Time &amp; Weather</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“天气&amp;时间”界面。</source>
+                <target>to access or hide the &quot;Time &amp; Weather&quot; interface.</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Notification-Cleard" xml:space="preserve">
                 <source>移除了当前区域的天气与时间设置。</source>
+                <target>The time &amp; weather settings for the current zone have been cleared.</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Notification-Saved" xml:space="preserve">
                 <source>保存了当前区域的天气与时间设置。</source>
+                <target>The time &amp; weather settings for the current zone have been saved.</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeDescription" xml:space="preserve">
                 <source>新增“天气&amp;时间”用以调节与保存区域内的天气与时间显示，可通过交互“导向地图”界面天气组件或使用“/pdr {command}”指令打开。</source>
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeTitle" xml:space="preserve">
                 <source>快捷天气时间设置</source>
-                <target>Set Time And Weather As Wish</target>
+                <target>Time &amp; Weather Editor</target>
             </trans-unit>
             <trans-unit id="FastTeleportPanel-Abort" xml:space="preserve">
                 <source>放弃传送</source>
