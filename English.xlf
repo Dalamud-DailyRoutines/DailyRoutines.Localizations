@@ -4345,15 +4345,15 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-GilsShare-Complete" xml:space="preserve">
                 <source>完成了雇员金币平分。</source>
-                <target>Gils held by the retainers have been equalized.</target>
+                <target>The gils held by the retainers have been equalized.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-GilsShare-NoNeedToShare" xml:space="preserve">
                 <source>当前各雇员持有的金币无需平分。</source>
-                <target>There&apos;s no need to equalize gils.</target>
+                <target>There&apos;s no need to equalize the gils.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-GilsShare-PlayerGilFull" xml:space="preserve">
                 <source>持有的金币达到了上限，无法继续平分。</source>
-                <target>Failed to equalize gils since gils are about to reach the cap.</target>
+                <target>Failed to equalize the gils since they are about to reach the cap.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-GilsShare-Title" xml:space="preserve">
                 <source>自动平均雇员金币</source>
@@ -4413,6 +4413,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-ConductAbortBehavior" xml:space="preserve">
                 <source>采取了“{behavior}”用以处理意外情况。</source>
+                <target>The logic &quot;{behavior}&quot; has been adopted for edge cases.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-CreateNewBaseOnExisted" xml:space="preserve">
                 <source>以此为基础创建新配置</source>
@@ -4435,6 +4436,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-OpenUniversalis" xml:space="preserve">
                 <source>在“Universalis”上查看</source>
+                <target>View On Universalis</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-PercentageReduction" xml:space="preserve">
                 <source>单次降价幅度</source>
