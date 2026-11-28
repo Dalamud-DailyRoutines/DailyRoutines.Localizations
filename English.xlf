@@ -3613,9 +3613,11 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardDescription" xml:space="preserve">
                 <source>若当前职业为黑魔法师，自动禁止在“星极火”状态下发动“冰结”与在“灵极冰”状态下发动“火炎”，避免意外退出相关状态。</source>
+                <target>Automatically block &quot;Blizzard&quot; during the &quot;Astral Fire&quot; status and &quot;Fire&quot; during the &quot;Umbral Ice&quot; status if the current job is Black Mage.</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzardTitle" xml:space="preserve">
                 <source>自动防止退出“星极火”与“灵极冰”状态</source>
+                <target>Fire &amp; Blizzard Blocker</target>
             </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-AutoTryOn" xml:space="preserve">
                 <source>实时试穿</source>
