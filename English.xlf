@@ -147,7 +147,7 @@ For example: Naoki YoshidaChocobo</target>
             </trans-unit>
             <trans-unit id="AutoAddChatPrefixSuffixDescription" xml:space="preserve">
                 <source>配置完毕后, 在发送普通聊天消息时自动为其加上特定的前缀或后缀</source>
-                <target>After configurations, given prefixes or suffixes would be automatically added to chat messages while they&apos;re sent.</target>
+                <target>After configuration, given prefixes or suffixes would be automatically added to chat messages while they&apos;re sent.</target>
             </trans-unit>
             <trans-unit id="AutoAddChatPrefixSuffixTitle" xml:space="preserve">
                 <source>自动添加聊天信息前缀后缀</source>
@@ -3787,7 +3787,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRedirectActionTargetDescription" xml:space="preserve">
                 <source>配置完成后, 若待使用技能无法对当前目标释放, 则自动尝试重定向至先前可用目标</source>
-                <target>Automatically redirect the action to another available target according to the configurations if an action can not be executed on the current target.</target>
+                <target>Automatically redirect the action to another available target according to the configuration if an action can not be executed on the current target.</target>
             </trans-unit>
             <trans-unit id="AutoRedirectActionTargetTitle" xml:space="preserve">
                 <source>自动重定向技能目标</source>
@@ -3875,7 +3875,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRenewRecruitmentDescription" xml:space="preserve">
                 <source>配置完成后, 当招募剩余时间不足时, 自动编辑招募一次以续期</source>
-                <target>Automatically renew user&apos;s party recruitment while the remaining time is running low after configurations.</target>
+                <target>Automatically renew user&apos;s party recruitment while the remaining time is running low after configuration.</target>
             </trans-unit>
             <trans-unit id="AutoRenewRecruitmentTitle" xml:space="preserve">
                 <source>自动招募续期</source>
@@ -4381,11 +4381,11 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoAdjustWhenNewOnSale-Help" xml:space="preserve">
                 <source>上架商品时，仅可在“价格调整”界面内调整上架数量，点击“确认”后，将根据配置与市场时价自动指定出售价格。</source>
-                <target>Allow to adjust the quantity only in the &quot;Adjust Price&quot; interface. The price will be determined automatically based on the configurations and data.</target>
+                <target>The price will be assigned automatically based on the configuration and market data, in which case only the quantity could be specified in the &quot;Adjust Price&quot; interface.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoAdjustWhenNewOnSale-Warning" xml:space="preserve">
                 <source>无法手动调整价格，将根据配置与市场时价自动确定出售价格。</source>
-                <target>The price cannot be adjusted manually due to the settings. It will be determined automatically based on the configurations and data while listing.</target>
+                <target>The price cannot be specified or adjusted manually due to the settings. It will be assigned automatically based on the configuration and market data.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoOnSale" xml:space="preserve">
                 <source>自动确认上架</source>
@@ -4393,7 +4393,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoOnSale-Help" xml:space="preserve">
                 <source>上架商品时，将自动点击“价格调整”界面内的“确认”按钮。</source>
-                <target>Automatically confirm while listing in the &quot;Adjust Price&quot; interface.</target>
+                <target>Automatically confirm while listing items in the &quot;Adjust Price&quot; interface.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-CacheCleared" xml:space="preserve">
                 <source>清除了价格缓存。</source>
@@ -5063,7 +5063,7 @@ You could add a player to the list via the right-click menu.</target>
             <trans-unit id="AutoTrackPlayers-Notification-ToTrack" xml:space="preserve">
                 <source>开始持续追踪{player}，可以在打开的界面中详细配置。
 ※输入文本指令“{command}”即可再次打开该界面。</source>
-                <target>Now tracking {player}... Detailed configurations are available in the dedicated interface that simultaneously pops up.
+                <target>Now tracking {player}... Detailed configuration is available in the dedicated interface that simultaneously pops up.
 ※ The command &quot;{command}&quot; is to access the dedicated interface after hiding it.</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Track" xml:space="preserve">
