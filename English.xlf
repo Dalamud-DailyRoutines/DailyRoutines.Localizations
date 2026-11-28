@@ -1786,6 +1786,7 @@ If it reaches 400,000 Skyward Points for a job, the automation process will proc
             </trans-unit>
             <trans-unit id="AutoGuardChatMessage-CommandHelp" xml:space="preserve">
                 <source>开启或关闭聊天消息发送防护。</source>
+                <target>to enable or disable command-only mode in Chat Log.</target>
             </trans-unit>
             <trans-unit id="AutoGuardChatMessage-Disabled" xml:space="preserve">
                 <source>关闭了聊天消息发送防护。
@@ -1800,6 +1801,7 @@ If it reaches 400,000 Skyward Points for a job, the automation process will proc
             </trans-unit>
             <trans-unit id="AutoGuardChatMessageTitle" xml:space="preserve">
                 <source>聊天消息发送防护</source>
+                <target>Command-only Mode In Chat Log</target>
             </trans-unit>
             <trans-unit id="AutoGuardFishingStateDescription" xml:space="preserve">
                 <source>钓鱼期间, 除非手动使用技能 &quot;{0}&quot; 或在按住打断热键的状态下操作游戏以打断, 否则自动屏蔽所有会中断钓鱼的行为, 以防止意外误操作</source>
