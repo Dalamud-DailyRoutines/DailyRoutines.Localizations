@@ -3513,9 +3513,11 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-ControlAndRaise" xml:space="preserve">
                 <source>控制与复活</source>
+                <target>制御と復活</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PVP" xml:space="preserve">
                 <source>玩家对战</source>
+                <target>PvP</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatus-Category-PartyBuff" xml:space="preserve">
                 <source>团队增益</source>
@@ -3837,9 +3839,11 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderDescription" xml:space="preserve">
                 <source>打开“队员招募”界面后，定期自动刷新列表。</source>
+                <target>「メンバー募集」画面を開くと、リストが定期的に自動更新されます。</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderTitle" xml:space="preserve">
                 <source>自动刷新队员招募列表</source>
+                <target>メンバー募集リストを自動更新</target>
             </trans-unit>
             <trans-unit id="AutoRefuseTrade-ExtraCommands" xml:space="preserve">
                 <source>额外文本指令 (一行一条)</source>
@@ -7625,18 +7629,23 @@ UI: {0}
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Addon-Title" xml:space="preserve">
                 <source>天气&amp;时间</source>
+                <target>天気＆時間</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“天气&amp;时间”界面。</source>
+                <target>「天気＆時間」画面を開く、または閉じる。</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Notification-Cleard" xml:space="preserve">
                 <source>移除了当前区域的天气与时间设置。</source>
+                <target>現在のエリアの天候と時刻の設定を削除しました。</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Notification-Saved" xml:space="preserve">
                 <source>保存了当前区域的天气与时间设置。</source>
+                <target>現在のエリアの天候と時刻の設定を保存しました。</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeDescription" xml:space="preserve">
                 <source>新增“天气&amp;时间”用以调节与保存区域内的天气与时间显示，可通过交互“导向地图”界面天气组件或使用“/pdr {command}”指令打开。</source>
+                <target>「天候＆時間」機能が追加されました。この機能では、エリア内の天候や時間の表示を調整・保存できます。「ナビゲーションマップ」画面上の天候ウィジェットを操作するか、「/pdr {command}」コマンドを使用することで開くことができます。</target>
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeTitle" xml:space="preserve">
                 <source>快捷天气时间设置</source>
