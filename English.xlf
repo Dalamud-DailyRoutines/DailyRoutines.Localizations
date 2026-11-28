@@ -4289,6 +4289,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-AbortBehavior-SellToVendor" xml:space="preserve">
                 <source>委托雇员出售物品</source>
+                <target>Sell To NPC Vendor</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-AbortCondition-AboveExpected" xml:space="preserve">
                 <source>高于预期值</source>
@@ -5543,7 +5544,7 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterCommandInputDescription" xml:space="preserve">
                 <source>在输入命令时, 自动将大小写、全半角形式不正确的命令转换为正确的命令</source>
-                <target>Automatically converts incorrect case and full/half-case commands to correct commands when entering commands.</target>
+                <target>Automatically converts incorrect case and full/half-width commands to correct commands when entering commands.</target>
             </trans-unit>
             <trans-unit id="BetterCommandInputTitle" xml:space="preserve">
                 <source>更好的命令输入</source>
