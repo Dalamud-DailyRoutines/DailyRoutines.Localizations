@@ -5521,7 +5521,7 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-CurrentFPS" xml:space="preserve">
                 <source>当前帧数</source>
-                <target>Current FPS</target>
+                <target>Current Frame Per Second</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-DTR-Tooltip" xml:space="preserve">
                 <source>[左键] 打开帧数限制界面。
@@ -5529,11 +5529,11 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-FastSetFPSLimitation" xml:space="preserve">
                 <source>快速设置</source>
-                <target>Shortcut Settings</target>
+                <target>Shortcuts</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-MaxFPS" xml:space="preserve">
                 <source>最高帧数</source>
-                <target>FPS Cap</target>
+                <target>Frame Rate Cap</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-FrameTime" xml:space="preserve">
                 <source>帧耗时：{ms}毫秒</source>
