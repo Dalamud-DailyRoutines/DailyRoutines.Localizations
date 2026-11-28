@@ -4308,7 +4308,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-AbortCondition-BelowVendorPrice" xml:space="preserve">
                 <source>低于收购价</source>
-                <target>Below Buying Price</target>
+                <target>Below Price At NPC Vendors</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-AbortCondition-ExceedsMaximumReduction" xml:space="preserve">
                 <source>大于可接受降价值</source>
@@ -4344,6 +4344,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-GilsShare-Complete" xml:space="preserve">
                 <source>完成了雇员金币平分。</source>
+                <target>Gils held by the retainer have been halved.</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-GilsShare-NoNeedToShare" xml:space="preserve">
                 <source>当前各雇员持有的金币无需平分。</source>
@@ -4365,7 +4366,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoAdjustPrice-AllRetainers" xml:space="preserve">
                 <source>改价（全部雇员）</source>
-                <target>Adjust (All Retainers)</target>
+                <target>Adjust Price (All Retainers)</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoAdjustPrice-AllSame" xml:space="preserve">
                 <source>自动修改同类物品价格</source>
@@ -4373,7 +4374,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoAdjustPrice-Batch" xml:space="preserve">
                 <source>批量修改价格</source>
-                <target>Batch Adjust</target>
+                <target>Batch Adjust Price</target>
             </trans-unit>
             <trans-unit id="AutoRetainerWork-PriceAdjust-AutoAdjustWhenNewOnSale" xml:space="preserve">
                 <source>自动指定出售价格</source>
