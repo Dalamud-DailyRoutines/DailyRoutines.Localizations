@@ -981,6 +981,7 @@ Blacklist: Skip cutscenes only if the current area is not blacklisted</target>
             </trans-unit>
             <trans-unit id="AutoDisplayIDInformationTitle" xml:space="preserve">
                 <source>自动显示唯一标识符信息</source>
+                <target>Explicit IDs For Everything</target>
             </trans-unit>
             <trans-unit id="AutoDisplayMSQProgressDescription" xml:space="preserve">
                 <source>若尚有未完成的主线任务, 则自动在主线向导界面内显示当前剩余的主线任务件数与已完成进度百分比</source>
@@ -3815,6 +3816,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-AutoRefreshTooltip" xml:space="preserve">
                 <source>开启或暂停自动刷新队员招募列表。</source>
+                <target>Enable or disable the auto refresh for Party Finder.</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-Format" xml:space="preserve">
                 <source>{interval}秒</source>
@@ -3822,6 +3824,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-IntervalPrompt" xml:space="preserve">
                 <source>请设定自动刷新间隔（秒）。</source>
+                <target>Please set a refresh interval in seconds.</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-OnlyInactive" xml:space="preserve">
                 <source>仅空闲时</source>
@@ -3829,6 +3832,7 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinder-OnlyInactiveTooltip" xml:space="preserve">
                 <source>操作队员招募列表时会重置刷新计时，以避免打断浏览。</source>
+                <target>Any user input will reset the refresh timer.</target>
             </trans-unit>
             <trans-unit id="AutoRefreshPartyFinderDescription" xml:space="preserve">
                 <source>打开“队员招募”界面后，定期自动刷新列表。</source>
