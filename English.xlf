@@ -6820,7 +6820,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AddMarker" xml:space="preserve">
                 <source>添加自定义标记</source>
-                <target>Add Custom Marker</target>
+                <target>Add</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-AllGroups" xml:space="preserve">
                 <source>全部分组</source>
@@ -6863,7 +6863,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExportEmpty" xml:space="preserve">
                 <source>当前列表中没有可导出的地图标记。</source>
-                <target>There&apos;s no map marker to export in the list.</target>
+                <target>There&apos;s no map marker in the list.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExportFailed" xml:space="preserve">
                 <source>导出自定义地图标记失败。</source>
@@ -6873,7 +6873,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExtraCommands" xml:space="preserve">
                 <source>额外文本指令</source>
-                <target>Accompanying Command</target>
+                <target>Associated Commands</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ExtraCommands-Placeholder" xml:space="preserve">
                 <source>输入左键点击此标记时要执行的文本指令，不需要则留空。
@@ -6885,6 +6885,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-IconID" xml:space="preserve">
                 <source>图标唯一标识符</source>
+                <target>Icon ID</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Import" xml:space="preserve">
                 <source>从剪贴板导入</source>
@@ -6892,12 +6893,15 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ImportFailed" xml:space="preserve">
                 <source>导入自定义地图标记失败。</source>
+                <target>Failed to import the custom map markers.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-ImportInvalid" xml:space="preserve">
                 <source>剪贴板中没有有效的自定义地图标记数据。</source>
+                <target>There&apos;s no valid data in the clipboard.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Imported" xml:space="preserve">
                 <source>导入了{count}个自定义地图标记。</source>
+                <target>{count, plural, one {# map marker has} other {# map markers have}} been imported.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-InvalidMap" xml:space="preserve">
                 <source>无效的地图数据</source>
@@ -6917,6 +6921,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-PlacementHint" xml:space="preserve">
                 <source>点击地图以放置自定义标记。</source>
+                <target>Click the map to place a custom map marker.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarker-Saved" xml:space="preserve">
                 <source>保存了自定义地图标记。</source>
@@ -6936,7 +6941,7 @@ That is, to register on Duty Finder with these two duty selected, &quot;The Pool
             </trans-unit>
             <trans-unit id="CustomizeMapMarkerDescription" xml:space="preserve">
                 <source>支持为“地图”界面添加不限数量的自定义标记，并可备注、分组与批量导入或导出。</source>
-                <target>Provide an unlimited amount of custom map markers for the in-game map, along with comments, grouping, and batch import &amp; export.</target>
+                <target>Provide an unlimited amount of custom map markers for the map, along with comments, grouping, and batch import &amp; export.</target>
             </trans-unit>
             <trans-unit id="CustomizeMapMarkerTitle" xml:space="preserve">
                 <source>自定义地图标记</source>
