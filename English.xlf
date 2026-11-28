@@ -5543,15 +5543,18 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-OpenAddon" xml:space="preserve">
                 <source>打开帧数限制界面</source>
+                <target>Access Dedicated Panel</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Pin" xml:space="preserve">
                 <source>固定窗口</source>
+                <target>Pin</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Unlimited" xml:space="preserve">
                 <source>无上限</source>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Unpin" xml:space="preserve">
                 <source>取消固定</source>
+                <target>Unpin</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Stat-Avg" xml:space="preserve">
                 <source>平均</source>
