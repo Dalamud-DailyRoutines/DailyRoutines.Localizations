@@ -1786,6 +1786,7 @@ If it reaches 400,000 Skyward Points for a job, the automation process will proc
             </trans-unit>
             <trans-unit id="AutoGuardChatMessage-CommandHelp" xml:space="preserve">
                 <source>开启或关闭聊天消息发送防护。</source>
+                <target>to enable or disable command-only mode in Chat Log.</target>
             </trans-unit>
             <trans-unit id="AutoGuardChatMessage-Disabled" xml:space="preserve">
                 <source>关闭了聊天消息发送防护。
@@ -1800,6 +1801,7 @@ If it reaches 400,000 Skyward Points for a job, the automation process will proc
             </trans-unit>
             <trans-unit id="AutoGuardChatMessageTitle" xml:space="preserve">
                 <source>聊天消息发送防护</source>
+                <target>Command-only Mode In Chat Log</target>
             </trans-unit>
             <trans-unit id="AutoGuardFishingStateDescription" xml:space="preserve">
                 <source>钓鱼期间, 除非手动使用技能 &quot;{0}&quot; 或在按住打断热键的状态下操作游戏以打断, 否则自动屏蔽所有会中断钓鱼的行为, 以防止意外误操作</source>
@@ -5513,61 +5515,73 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
 /pdr fps off 不限制帧率。
 /pdr fps toggle 限制或不限制帧率。
 /pdr fps &lt;帧数&gt; 设置目标帧数（1至32767之间的整数）并限制帧率。</source>
-                <target>to access or hide the shortcut interface.
-/pdr fps on to enable the cap.
-/pdr fps off to disable the cap.
-/pdr fps toggle to enable or disable the cap.
-/pdr fps &lt;frame per second&gt; to set or adjust the cap. The parameter should be an integer between 1 and 32767.</target>
+                <target>to access or hide the dedicated panel.
+/pdr fps on to enable the frame rate cap.
+/pdr fps off to disable the frame rate cap.
+/pdr fps toggle to enable or disable the frame rate cap.
+/pdr fps &lt;frame per second&gt; to set or adjust the frame rate cap. The parameter should be an integer between 1 and 32767.</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-CurrentFPS" xml:space="preserve">
                 <source>当前帧数</source>
-                <target>Current FPS</target>
+                <target>Current Frame Rate</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-DTR-Tooltip" xml:space="preserve">
                 <source>[左键] 打开帧数限制界面。
 [右键] 打开帧数监测界面。</source>
+                <target>[Left Click] Access Dedicated Panel
+[Right Click] Access Real-time Metrics</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-FastSetFPSLimitation" xml:space="preserve">
                 <source>快速设置</source>
-                <target>Shortcut Settings</target>
+                <target>Shortcuts</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-MaxFPS" xml:space="preserve">
                 <source>最高帧数</source>
-                <target>FPS Cap</target>
+                <target>Frame Rate Cap</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-FrameTime" xml:space="preserve">
                 <source>帧耗时：{ms}毫秒</source>
+                <target>Frame Time: {ms} ms</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Limit" xml:space="preserve">
                 <source>上限：{fps}帧</source>
+                <target>Cap: {fps} FPS</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-OpenAddon" xml:space="preserve">
                 <source>打开帧数限制界面</source>
+                <target>Access Dedicated Panel</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Pin" xml:space="preserve">
                 <source>固定窗口</source>
+                <target>Pin</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Unlimited" xml:space="preserve">
                 <source>无上限</source>
+                <target>Uncapped</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Overlay-Unpin" xml:space="preserve">
                 <source>取消固定</source>
+                <target>Unpin</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Stat-Avg" xml:space="preserve">
                 <source>平均</source>
+                <target>Avg</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Stat-Max" xml:space="preserve">
                 <source>最高</source>
+                <target>Max</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Stat-Min" xml:space="preserve">
                 <source>最低</source>
+                <target>Min</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitation-Stat-OnePercentLow" xml:space="preserve">
                 <source>1%低帧</source>
+                <target>1% Low</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitationDescription" xml:space="preserve">
                 <source>支持以任意值限制游戏帧率，并在服务器信息栏实时显示当前帧数，且提供原生界面快捷限制帧率。</source>
-                <target>Allow to set the frame rate cap to any value rather than the several fixed options provided by the game. The feature comes with real-time statistics in Server Info Bar and a vanilla-style shortcut to adjust the frame rate cap on the fly.</target>
+                <target>Allow to set the frame rate cap to any value rather than one of the few fixed built-in options. The feature comes with a real-time FPS widget in Server Info Bar and a dedicated vanilla-style panel to adjust the frame rate cap on the fly.</target>
             </trans-unit>
             <trans-unit id="BetterFPSLimitationTitle" xml:space="preserve">
                 <source>更好的游戏帧数限制</source>
@@ -7557,25 +7571,20 @@ If the option is enabled, the tray icon would persistently exist even when the g
                 <source>修改时间</source>
                 <target>Adjust Time</target>
             </trans-unit>
+            <trans-unit id="FastSetWeatherTime-Addon-Title" xml:space="preserve">
+                <source>天气&amp;时间</source>
+            </trans-unit>
             <trans-unit id="FastSetWeatherTime-CommandHelp" xml:space="preserve">
-                <source>打开快捷天气时间设置界面</source>
-                <target>Open Time And Weather Panel</target>
+                <source>打开或关闭“天气&amp;时间”界面。</source>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Notification-Cleard" xml:space="preserve">
-                <source>已移除当前区域天气与时间设置</source>
-                <target>The combination of time and weather in the current area has been cleared.</target>
+                <source>移除了当前区域的天气与时间设置。</source>
             </trans-unit>
             <trans-unit id="FastSetWeatherTime-Notification-Saved" xml:space="preserve">
-                <source>已保存当前区域天气与时间设置</source>
-                <target>The combination of time and weather has been saved.</target>
-            </trans-unit>
-            <trans-unit id="FastSetWeatherTime-OperationHelp-ClickNaviMap" xml:space="preserve">
-                <source>单击导向地图界面天气图标</source>
-                <target>Click the weather icon on the minimap.</target>
+                <source>保存了当前区域的天气与时间设置。</source>
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeDescription" xml:space="preserve">
-                <source>提供游戏原生风格的快捷天气时间设置界面, 并允许保存为区域设置自动应用, 通过交互导向地图界面天气或使用 /pdr {0} 打开</source>
-                <target>Provide a dedicated interface composed of vanilla game assets which allows users to set time and weather as wish. Combinations of time and weather based on areas could be saved for auto application purposes. The interface could be accessed by clicking the weather icon on the minimap or executing the command /pdr {0}.</target>
+                <source>新增“天气&amp;时间”用以调节与保存区域内的天气与时间显示，可通过交互“导向地图”界面天气组件或使用“/pdr {command}”指令打开。</source>
             </trans-unit>
             <trans-unit id="FastSetWeatherTimeTitle" xml:space="preserve">
                 <source>快捷天气时间设置</source>
