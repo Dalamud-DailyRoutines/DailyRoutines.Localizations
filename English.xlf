@@ -3597,10 +3597,11 @@ Remaining Time: {0} second(s)</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatusDescription" xml:space="preserve">
                 <source>使用技能时检测自身、目标或队友身上的相关状态，可能重复时自动阻止技能发动。</source>
+                <target>Perform quick checks on status across self, party members and targets before executing an action, and block it if it would re-apply active status.</target>
             </trans-unit>
             <trans-unit id="AutoPreventDuplicateStatusTitle" xml:space="preserve">
                 <source>自动防止技能重复</source>
-                <target>Redundant Action Blocker</target>
+                <target>Status Reapplication Blocker</target>
             </trans-unit>
             <trans-unit id="AutoPreventFireBlizzard-Notification" xml:space="preserve">
                 <source>状态受限，无法发动{action}。</source>
