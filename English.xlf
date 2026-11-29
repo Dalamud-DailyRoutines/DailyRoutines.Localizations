@@ -9356,9 +9356,11 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-InBattle" xml:space="preserve">
                 <source>参加人数：{count}人/进度：{percentage}%</source>
+                <target>Players Engaged: {count} / Progress: {percentage}%</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-Register" xml:space="preserve">
                 <source>剩余时间：{seconds}秒</source>
+                <target>{seconds, plural, one {# Second} other {# Seconds}} Remaining</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-WarmUp" xml:space="preserve">
                 <source>准备开始</source>
@@ -9370,15 +9372,19 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CE" xml:space="preserve">
                 <source>新的紧急遭遇战出现了。</source>
+                <target>New CE spotted.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CEStart" xml:space="preserve">
                 <source>紧急遭遇战开始了。</source>
+                <target>CE started.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-FATE" xml:space="preserve">
                 <source>新的危命任务出现了。</source>
+                <target>New FATE spotted.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-ForkTower" xml:space="preserve">
                 <source>两歧塔出现了。</source>
+                <target>A Forked Tower duty is now available.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-MagicPot" xml:space="preserve">
                 <source>新的魔法罐任务出现了。</source>
