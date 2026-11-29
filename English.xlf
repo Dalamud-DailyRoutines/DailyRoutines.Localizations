@@ -9404,10 +9404,13 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTP-Help" xml:space="preserve">
                 <source>&lt;索引/名称&gt; 传送到指定的魔路。</source>
+                <target>&lt;index/name&gt; to teleport to the specified occult aetheryte.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTreasure-Help" xml:space="preserve">
                 <source>&lt;路线名称&gt; 执行指定的自动寻宝路线。
 /pdr ptreasure abort 放弃自动寻宝。</source>
+                <target>&lt;route name&gt; to loot all coffers spotted along the specified route.
+/pdr ptreasure abort to abort the ongoing looting process.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-DistanceTo" xml:space="preserve">
                 <source>距离阈值（米）</source>
@@ -9530,6 +9533,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Help" xml:space="preserve">
                 <source>当宝箱距离小于设置值时，自动发送数据包打开宝箱。</source>
+                <target>Loot a coffer via direct packet operations if the distance to it is less than the given threshold.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-Danger" xml:space="preserve">
                 <source>距离区域起始地点过近，请远离后再开始。</source>
