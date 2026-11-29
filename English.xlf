@@ -8290,6 +8290,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-HealThresholdHelp" xml:space="preserve">
                 <source>小队中不存在体力百分比低于该阈值的队友时，按过量治疗策略处理。</source>
+                <target>Now performing the overhealing logic since there&apos;s no party member with an HP percentage below the specified threshold.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-Local" xml:space="preserve">
                 <source>重定向至自身</source>
@@ -8305,7 +8306,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTargetDescription" xml:space="preserve">
                 <source>过量治疗策略</source>
-                <target>Logic When Overheal</target>
+                <target>Overhealing Logic</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealWarning" xml:space="preserve">
                 <source>警告：阈值高于默认值，可能出现过量治疗。</source>
@@ -8334,6 +8335,8 @@ You could disable any module after finishing the wizard.</target>
             <trans-unit id="HealerHelper-OrderHelp" xml:space="preserve">
                 <source>顺序：由自身开始，按小队列表由上至下依次检查。
 逆序：由自身开始，按小队列表由下至上依次检查。</source>
+                <target>Sequential Order: From top to bottom of Party List.
+Reverse Order: From bottom to top of Party List.</target>
             </trans-unit>
             <trans-unit id="HealerHelperDescription" xml:space="preserve">
                 <source>配置后，使用治疗、康复、复活或占星术士的出卡等类型技能时，若当前目标为空或不可用，自动重定向发动目标。</source>
@@ -8680,7 +8683,7 @@ After modifying this item, you need to restart the module to take effect</target
             </trans-unit>
             <trans-unit id="LiveAnonymousMode-PartyListUpdateHelp" xml:space="preserve">
                 <source>由于游戏内小队列表界面为懒加载形式, 你可以采取开启/进入一个招募然后关闭/退出的方法手动触发一次刷新, 以显示混淆后的玩家名称</source>
-                <target>The in-game party list screen is lazy-loaded, so you can manually trigger the display of anonymized player names by opening the party finder and joining, or closing it and leaving.</target>
+                <target>The in-game Party List screen is lazy-loaded, so you can manually trigger the display of anonymized player names by opening the party finder and joining, or closing it and leaving.</target>
             </trans-unit>
             <trans-unit id="LiveAnonymousMode-RandomLetters" xml:space="preserve">
                 <source>随机字母</source>
