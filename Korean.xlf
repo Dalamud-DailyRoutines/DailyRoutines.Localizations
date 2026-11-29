@@ -8019,36 +8019,32 @@ UI: {0}
                 <target>HQ</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-CommonDescription" xml:space="preserve">
-                <source>根据目前版本的职业输出能力高低</source>
-                <target>현재 버전의 직업 화력 랭킹에 기반함</target>
+                <source>根据当前版本的职业输出能力自动选择目标。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-CustomDescription" xml:space="preserve">
-                <source>根据自定义顺序</source>
-                <target>지정한 순서에 따름</target>
+                <source>按自定义顺序选择目标。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-Melee2Min" xml:space="preserve">
-                <source>近战卡 后续</source>
-                <target>근거리 카드 지속</target>
+                <source>近战卡·后续</source>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-MeleeOpener" xml:space="preserve">
-                <source>近战卡 开场</source>
-                <target>근거리 카드 개시</target>
+                <source>近战卡·开场</source>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-Range2Min" xml:space="preserve">
-                <source>远程卡 后续</source>
-                <target>원거리 카드 지속</target>
+                <source>远程卡·后续</source>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-RangeOpener" xml:space="preserve">
-                <source>远程卡 开场</source>
-                <target>원거리 카드 개시</target>
+                <source>远程卡·开场</source>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCardTitle" xml:space="preserve">
                 <source>重定向出卡目标</source>
                 <target>【점성술사】 카드 사용 시 대상 자동 지정</target>
             </trans-unit>
-            <trans-unit id="HealerHelper-EasyDispel-Message" xml:space="preserve">
-                <source>康复目标 {0} {1} {2}</source>
-                <target>에스나 대상 {0} {1} {2}</target>
+            <trans-unit id="HealerHelper-CheckOrder" xml:space="preserve">
+                <source>检查顺序</source>
+            </trans-unit>
+            <trans-unit id="HealerHelper-EasyDispel-EnableDescription" xml:space="preserve">
+                <source>自动选择带有可康复状态的队友。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyDispelTitle" xml:space="preserve">
                 <source>重定向康复目标</source>
@@ -8059,74 +8055,54 @@ UI: {0}
                 <target>자동 전환 대상이 되는 스킬</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-EnableDescription" xml:space="preserve">
-                <source>根据小队成员 HP 百分比高低</source>
-                <target>파티원의 HP 상태에 따라 처리합니다.</target>
+                <source>自动选择体力百分比最低的队友。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-HealThreshold" xml:space="preserve">
                 <source>治疗阈值</source>
                 <target>힐 임계값</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-HealThresholdHelp" xml:space="preserve">
-                <source>若不存在 HP 低于该百分比的成员, 则会阻止相关技能释放</source>
-                <target>설정한 수치 미만의 HP인 파티원이 없을 경우, 관련 스킬 사용을 방지합니다.</target>
-            </trans-unit>
-            <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-FirstTank" xml:space="preserve">
-                <source>重定向至 MT</source>
-                <target>MT로 자동 전환</target>
+                <source>小队中不存在体力百分比低于该阈值的队友时，按过量治疗策略处理。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-Local" xml:space="preserve">
-                <source>重定向到自身</source>
-                <target>자신으로 자동 전환</target>
+                <source>重定向至自身</source>
+            </trans-unit>
+            <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-MainTank" xml:space="preserve">
+                <source>重定向至主要防护职业</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-Prevent" xml:space="preserve">
                 <source>阻止技能释放</source>
                 <target>스킬 발동을 차단</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTargetDescription" xml:space="preserve">
-                <source>过量治疗时的操作</source>
-                <target>오버힐 시 동작</target>
+                <source>过量治疗策略</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealWarning" xml:space="preserve">
-                <source>警告: 当前阈值设定过高, 可能出现过量治疗</source>
-                <target>경고: 현재의 임계값 설정이 너무 높습니다. 과잉 회복이 발생할 수 있습니다.</target>
+                <source>警告：阈值高于默认值，可能出现过量治疗。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHealTitle" xml:space="preserve">
                 <source>重定向治疗目标</source>
                 <target>【힐러】 회복 대상 자동 선택</target>
             </trans-unit>
-            <trans-unit id="HealerHelper-EasyRaise-Message" xml:space="preserve">
-                <source>复活目标 {0} {1} {2}</source>
-                <target>부활 대상: {0} {1} {2}</target>
+            <trans-unit id="HealerHelper-EasyRaise-EnableDescription" xml:space="preserve">
+                <source>自动选择陷入无法战斗状态且未处于“复活”状态的队友。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRaiseTitle" xml:space="preserve">
                 <source>重定向复活目标</source>
                 <target>부활 대상을 자동 전환</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRedirectDescription" xml:space="preserve">
-                <source>使用 {0} 技能时, 若当前目标为空或敌方时, 根据规则自动重定向技能释放对象</source>
-                <target>{0} 사용 시, 현재 대상이 비어있거나 적일 경우 설정한 규칙에 따라 대상을 재설정합니다.</target>
-            </trans-unit>
-            <trans-unit id="HealerHelper-Message-TargetRedirected" xml:space="preserve">
-                <source>{0}重定向至: {1} ({2} {3})</source>
-                <target>{0} 대상 변경: {1} ({2} {3})</target>
+                <source>发动“{action}”时，若当前目标为空或不可用，按规则自动重定向释放目标。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-Notification-TargetRedirected" xml:space="preserve">
-                <source>重定向至: {0} ({1} {2})</source>
-                <target>대상 변경: {0} ({1} {2})</target>
+                <source>“{action}”的发动对象重定向为{target}。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-OrderHelp" xml:space="preserve">
-                <source>顺序: 由自身开始, 按照小队列表由上至下依次检查
-逆序: 由自身开始, 按照小队列表由下至上依次检查</source>
-                <target>순서: 자신부터 시작해 파티 목록 위에서부터 순서대로 체크
-역순: 자신부터 시작해 파티 목록 아래에서부터 순서대로 체크</target>
-            </trans-unit>
-            <trans-unit id="HealerHelper-SingleTargetHeal" xml:space="preserve">
-                <source>单体治疗</source>
-                <target>단일 회복</target>
+                <source>顺序：由自身开始，按小队列表由上至下依次检查。
+逆序：由自身开始，按小队列表由下至上依次检查。</source>
             </trans-unit>
             <trans-unit id="HealerHelperDescription" xml:space="preserve">
-                <source>配置完成后, 若当前职业为治疗职业, 则在使用特定技能时根据设定对其使用进行优化</source>
-                <target>현재 직업이 힐러일 경우, 설정에 따라 특정 스킬의 사용을 자동으로 최적화합니다.</target>
+                <source>配置后，使用治疗、康复、复活或占星术士的出卡等类型技能时，若当前目标为空或不可用，自动重定向发动目标。</source>
             </trans-unit>
             <trans-unit id="HealerHelperTitle" xml:space="preserve">
                 <source>治疗职业技能优化</source>
