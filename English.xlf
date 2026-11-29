@@ -8305,7 +8305,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTargetDescription" xml:space="preserve">
                 <source>过量治疗策略</source>
-                <target>Overhealing Logic</target>
+                <target>Logic When Overheal</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealWarning" xml:space="preserve">
                 <source>警告：阈值高于默认值，可能出现过量治疗。</source>
@@ -8325,6 +8325,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRedirectDescription" xml:space="preserve">
                 <source>发动“{action}”时，若当前目标为空或不可用，按规则自动重定向释放目标。</source>
+                <target>Automatically redirect &quot;{action}&quot; if the initial target is unavailable or the character is not targeting any entity.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-Notification-TargetRedirected" xml:space="preserve">
                 <source>“{action}”的发动对象重定向为{target}。</source>
@@ -8336,7 +8337,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelperDescription" xml:space="preserve">
                 <source>配置后，使用治疗、康复、复活或占星术士的出卡等类型技能时，若当前目标为空或不可用，自动重定向发动目标。</source>
-                <target>Automatically redirect healing actions, revivals actions, Esuna and Arcana (Astrologian) if the initial target is unavailable.</target>
+                <target>Automatically redirect healing actions, revivals actions, Esuna and Arcana (Astrologian) if the initial target is unavailable or the character is not targeting any entity.</target>
             </trans-unit>
             <trans-unit id="HealerHelperTitle" xml:space="preserve">
                 <source>治疗职业技能优化</source>
