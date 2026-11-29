@@ -9540,6 +9540,7 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageAutoFace-Help" xml:space="preserve">
                 <source>发动辅助狂战士的“狂怒”技能时自动面向当前目标。</source>
+                <target>サポートバーサーカーのスキル「あばれる」を発動する際、自動的に現在のターゲットの方を向きます。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageReplace" xml:space="preserve">
                 <source>替换“狂怒”动画</source>
@@ -9547,6 +9548,7 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageReplace-Help" xml:space="preserve">
                 <source>使用战士的“裂石飞环”技能动画替换辅助狂战士的“狂怒”技能动画。</source>
+                <target>ウォーリアのスキル「フェルクリーヴ」のアニメーションを、バーサーカー（サポート）のスキル「あばれる」のアニメーションに置き換えます。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Monk-PhantomKickNoMove" xml:space="preserve">
                 <source>“踢击”无位移</source>
@@ -9554,6 +9556,7 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Monk-PhantomKickNoMove-Help" xml:space="preserve">
                 <source>辅助武僧的“踢击”技能不再产生任何位移效果。</source>
+                <target>サポートモンクのスキル「けり」は、移動効果を一切発生させなくなります。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures" xml:space="preserve">
                 <source>自动寻宝</source>
@@ -9564,6 +9567,10 @@ UI: {0}
 ※需要开启本模块的“自动开启周围宝箱”功能，不可用其他任何同类插件功能替代。建议设置不大于5的值，
 ※搜寻全程在地面以下，不会被其他正常游玩的玩家发现。
 ※搜寻结束后，将自动使用“亚返回”回到区域起始地点。</source>
+                <target>あらかじめ設定されたルートに沿って、エリア内に出現する宝箱を自動的に探索します。
+※本モジュールの「周囲の宝箱を自動的に開ける」機能を有効にする必要があります。他の類似プラグインの機能で代用することはできません。設定値は5以下にすることをお勧めします。
+※探索は常に地面の下で行われるため、通常通りプレイしている他のプレイヤーに見つかることはありません。
+※探索終了後は、自動的に「デジョン」を使用してエリアの開始地点へ戻ります。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures-LeftPoints" xml:space="preserve">
                 <source>剩余点位数</source>
@@ -9576,18 +9583,24 @@ UI: {0}
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-DistanceTo-Help" xml:space="preserve">
                 <source>设定过大值会因超出移动速度限制而被服务器强行登出。
 ※若网络环境不良，设定值最好不要超过5。</source>
+                <target>設定値が大きすぎると、移動速度制限を超えたとみなされ、サーバーから強制的にログアウトさせられます。
+※ネットワーク環境が不安定な場合は、設定値を5以下にすることをお勧めします。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Help" xml:space="preserve">
                 <source>当宝箱距离小于设置值时，自动发送数据包打开宝箱。</source>
+                <target>宝箱との距離が設定値未満になると、自動的にパケットを送信して宝箱を開けます。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-Danger" xml:space="preserve">
                 <source>距离区域起始地点过近，请远离后再开始。</source>
+                <target>エリアの開始地点に近すぎます。少し離れてから開始してください。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-End" xml:space="preserve">
                 <source>结束了自动寻宝。</source>
+                <target>自動宝探しを終了しました。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-ReturnToOrigPosition" xml:space="preserve">
                 <source>返回原始位置</source>
+                <target>元の位置に戻る</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelperDescription" xml:space="preserve">
                 <source>辅助游玩“蜃景幻界新月岛”相关副本, 包括快速传送/提醒区域事件、自动标记/开启宝箱等功能</source>
