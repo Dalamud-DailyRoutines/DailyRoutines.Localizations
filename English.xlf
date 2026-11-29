@@ -746,6 +746,12 @@ A higher roll delay will result in various items. A lower roll delay might resul
                 <source>自动宇宙好运道</source>
                 <target>Auto Cosmic Fortune</target>
             </trans-unit>
+            <trans-unit id="AutoCountPlayers-DTR-Format-Around" xml:space="preserve">
+                <source>周边：{count}人</source>
+            </trans-unit>
+            <trans-unit id="AutoCountPlayers-DTR-Format-Zone" xml:space="preserve">
+                <source>区域：{count}人</source>
+            </trans-unit>
             <trans-unit id="AutoCountPlayers-DisplayLineWhenTargetingMe" xml:space="preserve">
                 <source>被选中时显示连接线</source>
                 <target>Trace Line While Being Targeted</target>
@@ -778,10 +784,6 @@ A higher roll delay will result in various items. A lower roll delay might resul
                 <source>周边玩家</source>
                 <target>Players Nearby</target>
             </trans-unit>
-            <trans-unit id="AutoCountPlayers-PlayersAroundCount" xml:space="preserve">
-                <source>周边人数</source>
-                <target>Players Nearby</target>
-            </trans-unit>
             <trans-unit id="AutoCountPlayers-PlayersAroundInfo" xml:space="preserve">
                 <source>周边玩家列表</source>
                 <target>Players Nearby</target>
@@ -793,10 +795,6 @@ A higher roll delay will result in various items. A lower roll delay might resul
             <trans-unit id="AutoCountPlayers-PlayersTargetingMe" xml:space="preserve">
                 <source>正以你为目标的玩家</source>
                 <target>Being Targeted By</target>
-            </trans-unit>
-            <trans-unit id="AutoCountPlayers-PlayersZoneCount" xml:space="preserve">
-                <source>区域人数</source>
-                <target>Players In Zone</target>
             </trans-unit>
             <trans-unit id="AutoCountPlayers-TargetedHistory" xml:space="preserve">
                 <source>被选中历史</source>
@@ -5074,9 +5072,29 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
                 <source>自动定时登出</source>
                 <target>Auto Logout</target>
             </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AddNearby" xml:space="preserve">
+                <source>添加附近玩家</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AddTargetWithName" xml:space="preserve">
+                <source>添加当前目标：{player}</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AddonTitle" xml:space="preserve">
+                <source>持续追踪玩家一览</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AutoAssignMarker" xml:space="preserve">
+                <source>追踪玩家时自动分配未使用的场景标记</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AutoOpenWindow" xml:space="preserve">
+                <source>通过右键菜单追踪玩家时自动打开“持续追踪玩家一览”界面</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-ClearAll" xml:space="preserve">
+                <source>清空全部追踪玩家</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-ClearOnZoneChange" xml:space="preserve">
+                <source>切换区域时清空追踪列表</source>
+            </trans-unit>
             <trans-unit id="AutoTrackPlayers-CommandHelp" xml:space="preserve">
-                <source>打开/关闭追踪列表窗口</source>
-                <target>to access or hide the target list.</target>
+                <source>打开或关闭“持续追踪玩家一览”界面。</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ContextMenu-NotToTrack" xml:space="preserve">
                 <source>停止持续追踪</source>
@@ -5086,17 +5104,29 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
                 <source>持续追踪</source>
                 <target>Track</target>
             </trans-unit>
+            <trans-unit id="AutoTrackPlayers-Distance" xml:space="preserve">
+                <source>{distance}米</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-DistancePaused" xml:space="preserve">
+                <source>{distance}米 · 已暂停</source>
+            </trans-unit>
             <trans-unit id="AutoTrackPlayers-EmptyHint" xml:space="preserve">
-                <source>暂无追踪目标
-
-右键玩家菜单可添加追踪</source>
-                <target>No target to be tracked at the moment.
-
-You could add a player to the list via the right-click menu.</target>
+                <source>暂无追踪玩家</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-MarkerOccupied" xml:space="preserve">
+                <source>{marker}（当前：{player}）</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-NearbyEntry" xml:space="preserve">
+                <source>{player}（{distance}米）</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-NoMarker" xml:space="preserve">
-                <source>无</source>
-                <target>None</target>
+                <source>无场景标记</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-NoMarkerAssigned" xml:space="preserve">
+                <source>未分配标记</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-NoNearbyPlayers" xml:space="preserve">
+                <source>附近没有可添加的玩家</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Notification-NotToTrack" xml:space="preserve">
                 <source>停止了对{player}的持续追踪。</source>
@@ -5108,13 +5138,15 @@ You could add a player to the list via the right-click menu.</target>
                 <target>Now tracking {player}... Detailed configuration is available in the dedicated interface that simultaneously pops up.
 ※ The command &quot;{command}&quot; is to access the dedicated interface after hiding it.</target>
             </trans-unit>
+            <trans-unit id="AutoTrackPlayers-OutOfRange" xml:space="preserve">
+                <source>不在附近</source>
+            </trans-unit>
             <trans-unit id="AutoTrackPlayers-Track" xml:space="preserve">
                 <source>追踪</source>
                 <target>Track</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayersDescription" xml:space="preserve">
-                <source>配置完毕后, 使用场景标记持续追踪当前有效的多个玩家的位置信息</source>
-                <target>Automatically track the given players by updating Waymarks at a high frequency after configuration.</target>
+                <source>配置完毕后，使用本地场景标记持续追踪多名玩家的位置信息。</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayersTitle" xml:space="preserve">
                 <source>自动追踪玩家</source>
@@ -5837,22 +5869,15 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
                 <target>Better Following</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-CommandHelp" xml:space="preserve">
-                <source>打开/关闭自定义辅助职业列表界面</source>
-                <target>to access or hide the improved Phantom Job Repertoire interface.</target>
+                <source>打开或关闭“辅助职业列表”界面。</source>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-DragRealActionIcon" xml:space="preserve">
                 <source>真实技能</source>
                 <target>Immutable Action</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-DragRealActionIcon-Help" xml:space="preserve">
-                <source>拖拽出来的技能图标是否为真实技能
-
-若勾选, 拖拽出来的技能图标为真实技能, 不会随着辅助职业变更而变更
-若未选, 拖拽出来的技能图标为任务指令, 辅助职业变更时也会一并变更</source>
-                <target>The option determines whether the actions assigned to the hotbar later are immutable.
-
-If enabled, actions will remain as it is, no matter what the current phantom job is.
-If disabled, actions will vary based on the current phantom job, behaving like a Duty Action.</target>
+                <source>设置拖拽到热键栏的技能是真实技能还是任务指令。
+※真实技能不会随着辅助职业变更而变化，任务指令则会跟随辅助职业变更而变化。</source>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-ModifySupportJobOrder" xml:space="preserve">
                 <source>调整辅助职业显示顺序</source>
@@ -9353,25 +9378,11 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
                 <source>自动下坐骑</source>
                 <target>Auto Dismount</target>
             </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-CEHistory" xml:space="preserve">
-                <source>紧急遭遇战历史</source>
-                <target>CE History</target>
-            </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-CEHistory-LastTime" xml:space="preserve">
-                <source>上次触发时间</source>
-                <target>Last Trigger Time</target>
-            </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-CEHistory-Notify" xml:space="preserve">
-                <source>注: 副本 ID 会被复用, 相同的副本 ID 在长时间间隔后不一定为同一个副本, 此处仅为本地记录, 请以实际刷新情况为准</source>
-                <target>Please be aware that an instance ID could be reused after the predecessor ends its life cycle. A same instance ID doesn&apos;t suggest the exact same instance, especially when the ID re-occurs after a standard lifecycle duration. The records here are purely in local and have no update from the server side. Therefore, the records are just for reference.</target>
-            </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-InBattle" xml:space="preserve">
-                <source>参加人数: {0} / 进度: {1}%</source>
-                <target>Players Joined: {0} / Progress: {1}%</target>
+                <source>参加人数：{count}人/进度：{percentage}%</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-Register" xml:space="preserve">
-                <source>剩余时间: {0} 秒</source>
-                <target>Remaining Time: {0} second(s)</target>
+                <source>剩余时间：{seconds}秒</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-WarmUp" xml:space="preserve">
                 <source>准备开始</source>
@@ -9382,28 +9393,19 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
                 <target>Interrupt Wayfinding While Manually Moving</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CE" xml:space="preserve">
-                <source>发现了新的紧急遭遇战</source>
-                <target>New CE spotted</target>
+                <source>新的紧急遭遇战出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CEStart" xml:space="preserve">
-                <source>紧急遭遇战已开始</source>
-                <target>A CE has started</target>
+                <source>紧急遭遇战开始了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-FATE" xml:space="preserve">
-                <source>发现新的危命任务</source>
-                <target>New FATE spotted</target>
+                <source>新的危命任务出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-ForkTower" xml:space="preserve">
-                <source>区域内两歧塔已出现</source>
-                <target>The Forked Towers are now available in the current zone</target>
+                <source>两歧塔出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-MagicPot" xml:space="preserve">
-                <source>发现了新的魔法罐任务</source>
-                <target>New magic pot quest spotted</target>
-            </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-NotifyCEStarts" xml:space="preserve">
-                <source>通知紧急遭遇战开始</source>
-                <target>CE Notification</target>
+                <source>新的魔法罐任务出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-NotifyEventAppears" xml:space="preserve">
                 <source>通知区域事件出现</source>
@@ -9414,28 +9416,25 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
                 <target>Special Rewards</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PBuff-Help" xml:space="preserve">
-                <source>自动使用各辅助职业的长效增益效果技能</source>
-                <target>Auto Phantom Action For Durable Buff</target>
+                <source>使用各辅助职业的长效增益效果技能。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PCE-Help" xml:space="preserve">
-                <source>(&lt;abort&gt;) 寻路至新月岛区域内的紧急遭遇战 / 放弃寻路</source>
-                <target>( &lt;abort&gt; ) to navigate to the CE in the current zone, or to abort an ongoing process.</target>
+                <source>寻路至蜃景幻界新月岛内的紧急遭遇战。
+/pdr pce abort 放弃寻路。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PFate-Help" xml:space="preserve">
-                <source>(&lt;abort&gt;) 寻路至新月岛区域内当前完成进度最低的危命任务或魔法罐任务 / 放弃寻路</source>
-                <target>( &lt;abort&gt; ) to navigate to the FATE with the least progress in the current zone or the magic pot quest via wayfinding, or to abort an ongoing process.</target>
+                <source>寻路至蜃景幻界新月岛内当前进度最低的危命任务。
+/pdr pfate abort 放弃寻路。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTP-Help" xml:space="preserve">
-                <source>&lt;索引 / 名称 (大小写不敏感, 部分包含)&gt; 传送至对应的魔路</source>
-                <target>&lt;index / name (case insensitive, partial inclusive)&gt; to teleport to the specified occult aetheryte.</target>
+                <source>&lt;索引/名称&gt; 传送到指定的魔路。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTreasure-Help" xml:space="preserve">
-                <source>&lt;路线名称 (大小写不敏感, 部分包含) / abort&gt; 执行指定的自动寻宝路线 / 放弃自动寻宝</source>
-                <target>&lt; route name (case insensitive, partial inclusive) / abort &gt; to start collecting coffers following the specified route or abort an ongoing process.</target>
+                <source>&lt;路线名称&gt; 执行指定的自动寻宝路线。
+/pdr ptreasure abort 放弃自动寻宝。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-DistanceTo" xml:space="preserve">
-                <source>距离阈值 (m)</source>
-                <target>Threshold Distance (m)</target>
+                <source>距离阈值（米）</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Highlight" xml:space="preserve">
                 <source>突出标注</source>
@@ -9446,24 +9445,21 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
                 <target>Auto Commands While Joining &amp; Leaving</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-AutoEnableDisablePlugins-Help" xml:space="preserve">
-                <source>每次进入或离开新月岛副本时, 自动执行下方配置的指令</source>
-                <target>Automatically execute given commands while joining or leaving the Occult Crescent series of duties.</target>
+                <source>每次进入或离开蜃景幻界新月岛时，自动执行下方配置的指令。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-FastUseKnowledgeCrystal" xml:space="preserve">
                 <source>快捷使用知见水晶</source>
                 <target>Better Knowledge Crystal Interaction</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-FastUseKnowledgeCrystal-Help" xml:space="preserve">
-                <source>在知见水晶上显示快捷交互按钮, 以一键使用各辅助职业的长效增益效果技能</source>
-                <target>Provide buttons on Knowledge Crystals to execute the durable-buff actions belonging to various Phantom Jobs.</target>
+                <source>在知见水晶上新增快捷交互按钮，点击可一键使用各辅助职业的长效增益效果技能。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-HideDutyCommand" xml:space="preserve">
                 <source>隐藏“任务指令”界面</source>
                 <target>Hide &quot;Duty Action&quot;</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-HideDutyCommand-Help" xml:space="preserve">
-                <source>隐藏新月岛副本区域中用于显示辅助职业技能的“任务指令”界面</source>
-                <target>Hide the &quot;Duty Action&quot; interface in Occult Crescent, which is for phantom actions in the scenario.</target>
+                <source>隐藏蜃景幻界新月岛中用于显示辅助职业技能的“任务指令”界面。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-JoinDutyCommands" xml:space="preserve">
                 <source>进入副本时执行的指令</source>
@@ -9482,12 +9478,10 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
                 <target>Modify Info Interface</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-ModifyInfoHUD-Help" xml:space="preserve">
-                <source>修改新月岛信息界面, 添加一键延续长效增益效果、打开模块界面、打开地图等原生快捷操作按钮与额外信息显示</source>
-                <target>Provide various shortcuts in the information interface for better access to the module interface, the map, buff renewals and other helpful miscellaneous.</target>
+                <source>修改新月岛信息界面，添加一键延续长效增益效果、打开模块界面与打开地图按钮，并显示额外信息。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-Notification-CrystalNotFound" xml:space="preserve">
-                <source>未发现周围有可用的知见水晶或知见水晶距离过远</source>
-                <target>No available Knowledge Crystal nearby or you&apos;re too far from any Knowledge Crystal.</target>
+                <source>未在周围发现知见水晶或知见水晶距离过远。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-PrioritizeMoveTo" xml:space="preserve">
                 <source>优先尝试移动</source>
@@ -9498,32 +9492,28 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
                 <target>Auto &quot;Offensive Aria&quot;</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Bard-OffensiveAria-Help" xml:space="preserve">
-                <source>“攻击之歌”状态效果缺失或剩余时间不超过 20 秒时, 自动尝试使用该技能</source>
-                <target>Automatically execute &quot;Offensive Aria&quot; if the character is not holding the status or the remaining time of the status is less than 20 seconds.</target>
+                <source>“攻击之歌”状态缺失或剩余时间不超过20秒时，自动尝试发动该技能。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageAutoFace" xml:space="preserve">
                 <source>“狂怒”自动面向目标</source>
                 <target>Auto Orient For &quot;Rage&quot;</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageAutoFace-Help" xml:space="preserve">
-                <source>使用辅助狂战士的“狂怒”技能时自动面向当前目标</source>
-                <target>Automatically orient to the current target while executing Phantom Berserker&apos;s &quot;Rage&quot;.</target>
+                <source>发动辅助狂战士的“狂怒”技能时自动面向当前目标。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageReplace" xml:space="preserve">
                 <source>替换“狂怒”动画</source>
                 <target>Replace &quot;Rage&quot; Animation</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageReplace-Help" xml:space="preserve">
-                <source>使用战士的“裂石飞环”技能动画替换辅助狂战士的“狂怒”技能动画</source>
-                <target>Replace the action animation of Phantom Berserker&apos;s &quot;Rage&quot; with the action animation of Warrior&apos;s &quot;Fell Cleave&quot;.</target>
+                <source>使用战士的“裂石飞环”技能动画替换辅助狂战士的“狂怒”技能动画。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Monk-PhantomKickNoMove" xml:space="preserve">
                 <source>“踢击”无位移</source>
                 <target>No Gap Closer For &quot;Phantom Kick&quot;</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Monk-PhantomKickNoMove-Help" xml:space="preserve">
-                <source>使用辅助武僧的“踢击”技能时不再产生任何位移效果</source>
-                <target>Phantom Monk&apos;s &quot;Phantom Kick&quot; won&apos;t have its gap closer effect applied.</target>
+                <source>辅助武僧的“踢击”技能不再产生任何位移效果。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures" xml:space="preserve">
                 <source>自动寻宝</source>
@@ -9531,17 +9521,9 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures-Help" xml:space="preserve">
                 <source>自动根据预设路线在区域内搜寻刷新的宝箱。
-
-注：
-	- 需要开启本模块的“自动开启周围宝箱”功能，建议配置 ≤ 5 的距离阈值，不可用其他任何同类插件功能替代。
-	- 搜寻过程中, 将拦截修改上传至服务器的坐标数据包，不会被其他正常游玩的玩家发现。
-	- 单条路线搜寻结束后将自动使用“亚返回”技能回到区域起始地点。</source>
-                <target>Automatically navigate along a preset route and open all the coffers spotted.
-
-Note:
-	- Please enable the &quot;Auto Open Coffers Nearby&quot; feature provided by the module, since the module couldn&apos;t work with similar features provided by other plugins. It&apos;s recommended to set a distance threshold less than or equal to 5.
-	- The module will spoof all the data packets related to movement from the client during the process, in order to keep all the actions invisible to other players.
-	- The character will cast &quot;Occult Return&quot; once a route has been fully travelled.</target>
+※需要开启本模块的“自动开启周围宝箱”功能，不可用其他任何同类插件功能替代。建议设置不大于5的值，
+※搜寻全程在地面以下，不会被其他正常游玩的玩家发现。
+※搜寻结束后，将自动使用“亚返回”回到区域起始地点。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures-LeftPoints" xml:space="preserve">
                 <source>剩余点位数</source>
@@ -9552,24 +9534,20 @@ Note:
                 <target>Auto Open Coffers Nearby</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-DistanceTo-Help" xml:space="preserve">
-                <source>过大的值会因超出瞬间移动速度容忍范围而在尝试打开宝箱时被服务器强行登出下线，若网络环境不良，设置值最好不要大于 5</source>
-                <target>A excessively high threshold may lead to disconnection due to the speed detection deployed on the server. It&apos;s recommended to set a value less than or equal to 5 if your network is not consistently reliable.</target>
+                <source>设定过大值会因超出移动速度限制而被服务器强行登出。
+※若网络环境不良，设定值最好不要超过5。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Help" xml:space="preserve">
-                <source>当宝箱距离小于设置值时自动通过发送数据包的方式打开</source>
-                <target>Open a coffer via direct packet operations if the distance is less than the given threshold.</target>
+                <source>当宝箱距离小于设置值时，自动发送数据包打开宝箱。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-Danger" xml:space="preserve">
-                <source>距离区域起始地点过近, 请远离后并确认周围无人注意再点击开始</source>
-                <target>The character is too close to the starting point of the area. Please stay away and make sure no other players are nearby before starting.</target>
+                <source>距离区域起始地点过近，请远离后再开始。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-End" xml:space="preserve">
-                <source>本轮自动寻宝已结束</source>
-                <target>The current round of coffer collections has ended.</target>
+                <source>结束了自动寻宝。</source>
             </trans-unit>
-            <trans-unit id="OccultCrescentHelper-TreasureManager-ReturnToOrigPostion" xml:space="preserve">
+            <trans-unit id="OccultCrescentHelper-TreasureManager-ReturnToOrigPosition" xml:space="preserve">
                 <source>返回原始位置</source>
-                <target>Return To Origin</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelperDescription" xml:space="preserve">
                 <source>辅助游玩“蜃景幻界新月岛”相关副本, 包括快速传送/提醒区域事件、自动标记/开启宝箱等功能</source>
