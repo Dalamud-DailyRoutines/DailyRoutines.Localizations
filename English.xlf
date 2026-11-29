@@ -8282,6 +8282,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-EnableDescription" xml:space="preserve">
                 <source>自动选择体力百分比最低的队友。</source>
+                <target>Automatically redirect to the party member with the lowest HP percentage.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-HealThreshold" xml:space="preserve">
                 <source>治疗阈值</source>
@@ -8292,20 +8293,23 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-Local" xml:space="preserve">
                 <source>重定向至自身</source>
+                <target>Redirect To Self</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-MainTank" xml:space="preserve">
                 <source>重定向至主要防护职业</source>
-                <target>Automatically redirect to the main tank.</target>
+                <target>Redirect To MT</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-Prevent" xml:space="preserve">
                 <source>阻止技能释放</source>
-                <target>Block Action</target>
+                <target>Block</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTargetDescription" xml:space="preserve">
                 <source>过量治疗策略</source>
+                <target>Overhealing Logic</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealWarning" xml:space="preserve">
                 <source>警告：阈值高于默认值，可能出现过量治疗。</source>
+                <target>Warning: The current threshold is above the default, which may lead to overhealing.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHealTitle" xml:space="preserve">
                 <source>重定向治疗目标</source>
