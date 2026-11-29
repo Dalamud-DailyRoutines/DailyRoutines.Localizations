@@ -748,9 +748,11 @@ A higher roll delay will result in various items. A lower roll delay might resul
             </trans-unit>
             <trans-unit id="AutoCountPlayers-DTR-Format-Around" xml:space="preserve">
                 <source>周边：{count}人</source>
+                <target>Players Nearby: {count}</target>
             </trans-unit>
             <trans-unit id="AutoCountPlayers-DTR-Format-Zone" xml:space="preserve">
                 <source>区域：{count}人</source>
+                <target>Players In Zone: {count}</target>
             </trans-unit>
             <trans-unit id="AutoCountPlayers-DisplayLineWhenTargetingMe" xml:space="preserve">
                 <source>被选中时显示连接线</source>
@@ -8252,15 +8254,19 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-Melee2Min" xml:space="preserve">
                 <source>近战卡·后续</source>
+                <target>Melee Arcana (Filler)</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-MeleeOpener" xml:space="preserve">
                 <source>近战卡·开场</source>
+                <target>Melee Arcana (Opener)</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-Range2Min" xml:space="preserve">
                 <source>远程卡·后续</source>
+                <target>Ranged Arcana (Filler)</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-RangeOpener" xml:space="preserve">
                 <source>远程卡·开场</source>
+                <target>Ranged Arcana (Opener)</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCardTitle" xml:space="preserve">
                 <source>重定向出卡目标</source>
