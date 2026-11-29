@@ -9382,6 +9382,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-MagicPot" xml:space="preserve">
                 <source>新的魔法罐任务出现了。</source>
+                <target>New magic pot CE spotted.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-NotifyEventAppears" xml:space="preserve">
                 <source>通知区域事件出现</source>
@@ -9393,14 +9394,19 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PBuff-Help" xml:space="preserve">
                 <source>使用各辅助职业的长效增益效果技能。</source>
+                <target>to renew long-duration status.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PCE-Help" xml:space="preserve">
                 <source>寻路至蜃景幻界新月岛内的紧急遭遇战。
 /pdr pce abort 放弃寻路。</source>
+                <target>to navigate to the current CE.
+/pdr pce abort or to abort the ongoing wayfinding process.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PFate-Help" xml:space="preserve">
                 <source>寻路至蜃景幻界新月岛内当前进度最低的危命任务。
 /pdr pfate abort 放弃寻路。</source>
+                <target>to navigate to the FATE with the least progress in the current instance via wayfinding.
+/pdr pfate abort to abort the ongoing wayfinding process.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTP-Help" xml:space="preserve">
                 <source>&lt;索引/名称&gt; 传送到指定的魔路。</source>
@@ -9442,6 +9448,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-HideDutyCommand-Help" xml:space="preserve">
                 <source>隐藏蜃景幻界新月岛中用于显示辅助职业技能的“任务指令”界面。</source>
+                <target>Hide the &quot;Duty Action&quot; widget for phantom actions.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-JoinDutyCommands" xml:space="preserve">
                 <source>进入副本时执行的指令</source>
