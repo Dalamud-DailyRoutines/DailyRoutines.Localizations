@@ -9440,15 +9440,15 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-JoinDutyCommands" xml:space="preserve">
                 <source>进入副本时执行的指令</source>
-                <target>Commands While Joining</target>
+                <target>Associated Commands While Joining</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-LeaveDutyCommands" xml:space="preserve">
                 <source>离开副本时执行的指令</source>
-                <target>Collateral Commands While Leaving</target>
+                <target>Associated Commands While Leaving</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-ModifyDefaultEnterZonePosition" xml:space="preserve">
                 <source>重定向进入时的默认位置</source>
-                <target>Custom Spawn Location</target>
+                <target>Custom Entry Spawn Location</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-ModifyInfoHUD" xml:space="preserve">
                 <source>修改新月岛信息界面</source>
@@ -9462,7 +9462,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-PrioritizeMoveTo" xml:space="preserve">
                 <source>优先尝试移动</source>
-                <target>Prioritize to travel normally</target>
+                <target>Prioritize Wayfinding</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Bard-OffensiveAria" xml:space="preserve">
                 <source>自动使用“攻击之歌”</source>
