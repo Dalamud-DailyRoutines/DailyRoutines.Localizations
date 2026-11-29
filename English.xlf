@@ -9366,7 +9366,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-InterruptOnMovementInput" xml:space="preserve">
                 <source>接收到移动输入时中断寻路</source>
-                <target>Interrupt Wayfinding While Manually Moving</target>
+                <target>Interrupt Wayfinding On Manual Input</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CE" xml:space="preserve">
                 <source>新的紧急遭遇战出现了。</source>
@@ -9462,6 +9462,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-Notification-CrystalNotFound" xml:space="preserve">
                 <source>未在周围发现知见水晶或知见水晶距离过远。</source>
+                <target>There&apos;s no Knowledge Crystal nearby or the character is too far from a Knowledge Crystal.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-PrioritizeMoveTo" xml:space="preserve">
                 <source>优先尝试移动</source>
@@ -9532,6 +9533,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-Danger" xml:space="preserve">
                 <source>距离区域起始地点过近，请远离后再开始。</source>
+                <target>The character is too close to the departure location. Please try again after moving away.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-End" xml:space="preserve">
                 <source>结束了自动寻宝。</source>
