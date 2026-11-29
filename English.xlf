@@ -8244,9 +8244,11 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-CommonDescription" xml:space="preserve">
                 <source>根据当前版本的职业输出能力自动选择目标。</source>
+                <target>Automatically redirect based on theoretical job DPS for the current patch.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-CustomDescription" xml:space="preserve">
                 <source>按自定义顺序选择目标。</source>
+                <target>Automatically redirect based on the custom Arcana priority.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCard-Melee2Min" xml:space="preserve">
                 <source>近战卡·后续</source>
