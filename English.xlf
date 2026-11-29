@@ -5080,6 +5080,7 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AddonTitle" xml:space="preserve">
                 <source>持续追踪玩家一览</source>
+                <target>Tracking List</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AutoAssignMarker" xml:space="preserve">
                 <source>追踪玩家时自动分配未使用的场景标记</source>
@@ -5089,9 +5090,11 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ClearAll" xml:space="preserve">
                 <source>清空全部追踪玩家</source>
+                <target>Clear All</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ClearOnZoneChange" xml:space="preserve">
                 <source>切换区域时清空追踪列表</source>
+                <target>Clear All After Switching Zones</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“持续追踪玩家一览”界面。</source>
@@ -5124,22 +5127,25 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-NoMarkerAssigned" xml:space="preserve">
                 <source>未分配标记</source>
+                <target>Waymark Not Assigned</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-NoNearbyPlayers" xml:space="preserve">
                 <source>附近没有可添加的玩家</source>
+                <target>There&apos;s no trackable player nearby.</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Notification-NotToTrack" xml:space="preserve">
                 <source>停止了对{player}的持续追踪。</source>
-                <target>The tracking for {player} has been terminated.</target>
+                <target>The tracking of {player} has been terminated.</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Notification-ToTrack" xml:space="preserve">
                 <source>开始持续追踪{player}，可以在打开的界面中详细配置。
 ※输入文本指令“{command}”即可再次打开该界面。</source>
-                <target>Now tracking {player}... Detailed configuration is available in the dedicated interface that simultaneously pops up.
-※ The command &quot;{command}&quot; is to access the dedicated interface after hiding it.</target>
+                <target>Now tracking {player}... Please refer to the dedicated interface that pops up simultaneously for detailed configuration.
+※ To access the dedicated interface after hiding it, please execute the command &quot;{command}&quot;.</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-OutOfRange" xml:space="preserve">
                 <source>不在附近</source>
+                <target>Out Of Range</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Track" xml:space="preserve">
                 <source>追踪</source>
