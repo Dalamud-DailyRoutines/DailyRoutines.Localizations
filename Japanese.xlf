@@ -749,9 +749,11 @@
             </trans-unit>
             <trans-unit id="AutoCountPlayers-DTR-Format-Around" xml:space="preserve">
                 <source>周边：{count}人</source>
+                <target>周辺：{count}人</target>
             </trans-unit>
             <trans-unit id="AutoCountPlayers-DTR-Format-Zone" xml:space="preserve">
                 <source>区域：{count}人</source>
+                <target>エリア：{count}人</target>
             </trans-unit>
             <trans-unit id="AutoCountPlayers-DisplayLineWhenTargetingMe" xml:space="preserve">
                 <source>被选中时显示连接线</source>
@@ -5076,27 +5078,35 @@ ID/アライアンスに入る際、タンクが自分一人しかいないた�
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AddNearby" xml:space="preserve">
                 <source>添加附近玩家</source>
+                <target>近くのプレイヤーを追加</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AddTargetWithName" xml:space="preserve">
                 <source>添加当前目标：{player}</source>
+                <target>現在のターゲットを追加：{player}</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AddonTitle" xml:space="preserve">
                 <source>持续追踪玩家一览</source>
+                <target>継続追跡プレイヤー一覧</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AutoAssignMarker" xml:space="preserve">
                 <source>追踪玩家时自动分配未使用的场景标记</source>
+                <target>プレイヤーを追跡する際、未使用のシーンマーカーを自動的に割り当てる</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AutoOpenWindow" xml:space="preserve">
                 <source>通过右键菜单追踪玩家时自动打开“持续追踪玩家一览”界面</source>
+                <target>右クリックメニューからプレイヤーを追跡する際、「プレイヤー継続追跡一覧」画面を自動的に開く</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ClearAll" xml:space="preserve">
                 <source>清空全部追踪玩家</source>
+                <target>追跡中のプレイヤーをすべて削除</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ClearOnZoneChange" xml:space="preserve">
                 <source>切换区域时清空追踪列表</source>
+                <target>エリア切り替え時に追跡リストをクリアする</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“持续追踪玩家一览”界面。</source>
+                <target>「継続追跡中のプレイヤー一覧」画面を開閉します。</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ContextMenu-NotToTrack" xml:space="preserve">
                 <source>停止持续追踪</source>
@@ -5108,6 +5118,7 @@ ID/アライアンスに入る際、タンクが自分一人しかいないた�
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Distance" xml:space="preserve">
                 <source>{distance}米</source>
+                <target>{distance}メートル</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-DistancePaused" xml:space="preserve">
                 <source>{distance}米 · 已暂停</source>
