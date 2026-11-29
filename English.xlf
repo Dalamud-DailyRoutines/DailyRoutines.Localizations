@@ -4293,7 +4293,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoResumeQuestRedoDescription" xml:space="preserve">
                 <source>若已有中断的存档，则在登录、退出副本后自动继续游玩昔日重现。</source>
-                <target>Automatically resume the New Game+ progress after logging in or leaving a duty if there is a suspended save.</target>
+                <target>Automatically resume New Game+ after logging in or leaving a duty if there is a suspended save.</target>
             </trans-unit>
             <trans-unit id="AutoResumeQuestRedoTitle" xml:space="preserve">
                 <source>自动继续昔日重现</source>
@@ -5074,9 +5074,11 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AddNearby" xml:space="preserve">
                 <source>添加附近玩家</source>
+                <target>Add Player Nearby</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AddTargetWithName" xml:space="preserve">
                 <source>添加当前目标：{player}</source>
+                <target>Add Current Target {player}</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AddonTitle" xml:space="preserve">
                 <source>持续追踪玩家一览</source>
@@ -5084,6 +5086,7 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AutoAssignMarker" xml:space="preserve">
                 <source>追踪玩家时自动分配未使用的场景标记</source>
+                <target>Auto Assign Waymarks</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AutoOpenWindow" xml:space="preserve">
                 <source>通过右键菜单追踪玩家时自动打开“持续追踪玩家一览”界面</source>
@@ -5117,15 +5120,19 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-EmptyHint" xml:space="preserve">
                 <source>暂无追踪玩家</source>
+                <target>No Active Target</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-MarkerOccupied" xml:space="preserve">
                 <source>{marker}（当前：{player}）</source>
+                <target>{marker} (assigned to {player})</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-NearbyEntry" xml:space="preserve">
                 <source>{player}（{distance}米）</source>
+                <target>{player} ({distance}m)</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-NoMarker" xml:space="preserve">
                 <source>无场景标记</source>
+                <target>No Waymark</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-NoMarkerAssigned" xml:space="preserve">
                 <source>未分配标记</source>
@@ -5155,6 +5162,7 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayersDescription" xml:space="preserve">
                 <source>配置完毕后，使用本地场景标记持续追踪多名玩家的位置信息。</source>
+                <target>Automatically track all the specified players by updating Waymarks at a high frequency after configuration.</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayersTitle" xml:space="preserve">
                 <source>自动追踪玩家</source>
