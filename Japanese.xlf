@@ -9453,16 +9453,22 @@ UI: {0}
             <trans-unit id="OccultCrescentHelper-Command-PFate-Help" xml:space="preserve">
                 <source>寻路至蜃景幻界新月岛内当前进度最低的危命任务。
 /pdr pfate abort 放弃寻路。</source>
+                <target>クレセントアイル / 三日月島内で、現在の進行度が最も低いF.A.T.E.へ向かいます。
+/pdr pfate abort 目的地への移動を中止します。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTP-Help" xml:space="preserve">
                 <source>&lt;索引/名称&gt; 传送到指定的魔路。</source>
+                <target>&lt;索引/名称&gt; 指定された魔路へ転送する。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTreasure-Help" xml:space="preserve">
                 <source>&lt;路线名称&gt; 执行指定的自动寻宝路线。
 /pdr ptreasure abort 放弃自动寻宝。</source>
+                <target>&lt;ルート名&gt; 指定した自動トレジャーハントルートを実行します。
+/pdr ptreasure abort 自動トレジャーハントを中止します。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-DistanceTo" xml:space="preserve">
                 <source>距离阈值（米）</source>
+                <target>距離閾値（m）</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Highlight" xml:space="preserve">
                 <source>突出标注</source>
@@ -9474,6 +9480,7 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-AutoEnableDisablePlugins-Help" xml:space="preserve">
                 <source>每次进入或离开蜃景幻界新月岛时，自动执行下方配置的指令。</source>
+                <target>クレセントアイル / 三日月島に出入りするたびに、以下に設定したコマンドが自動的に実行されます。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-FastUseKnowledgeCrystal" xml:space="preserve">
                 <source>快捷使用知见水晶</source>
