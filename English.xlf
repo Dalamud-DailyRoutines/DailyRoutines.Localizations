@@ -5090,6 +5090,7 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-AutoOpenWindow" xml:space="preserve">
                 <source>通过右键菜单追踪玩家时自动打开“持续追踪玩家一览”界面</source>
+                <target>Access Tracking List While Adding Players Via Right-click Menu</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ClearAll" xml:space="preserve">
                 <source>清空全部追踪玩家</source>
@@ -5101,6 +5102,7 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“持续追踪玩家一览”界面。</source>
+                <target>to access or hide the tracking list.</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ContextMenu-NotToTrack" xml:space="preserve">
                 <source>停止持续追踪</source>
@@ -5162,7 +5164,7 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayersDescription" xml:space="preserve">
                 <source>配置完毕后，使用本地场景标记持续追踪多名玩家的位置信息。</source>
-                <target>Automatically track all the specified players by updating Waymarks at a high frequency after configuration.</target>
+                <target>Automatically track all the specified players by updating Waymarks at a high frequency after configuration. All Waymarks changes are local and only perceptible to you.</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayersTitle" xml:space="preserve">
                 <source>自动追踪玩家</source>
@@ -5905,7 +5907,7 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobListDescription" xml:space="preserve">
                 <source>将蜃景幻界新月岛中的“辅助职业列表”界面替换为更加美观易用的界面，支持自定义排序、外显职业名称、拖出真实技能与显示解锁方式。</source>
-                <target>Provide a better Phantom Job Repertoire interface, allowing to customize job order, display job names explicitly, assign immutable job actions, inquire unlock requirements, etc.</target>
+                <target>Provide a better Phantom Job Repertoire with an improved appearance, allowing to customize the job order, display job names explicitly, assign immutable actions to hotbars and inquire unlock requirements.</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobListTitle" xml:space="preserve">
                 <source>更好的辅助职业列表</source>
