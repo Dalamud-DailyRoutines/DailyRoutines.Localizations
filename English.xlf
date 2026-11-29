@@ -9411,6 +9411,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-DistanceTo" xml:space="preserve">
                 <source>距离阈值（米）</source>
+                <target>Distance Threshold (meters)</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Highlight" xml:space="preserve">
                 <source>突出标注</source>
@@ -9500,6 +9501,10 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
 ※需要开启本模块的“自动开启周围宝箱”功能，不可用其他任何同类插件功能替代。建议设置不大于5的值，
 ※搜寻全程在地面以下，不会被其他正常游玩的玩家发现。
 ※搜寻结束后，将自动使用“亚返回”回到区域起始地点。</source>
+                <target>Automatically loot all coffers spotted along the built-in routes.
+※Please enable the &quot;Auto Loot Coffers Nearby&quot; feature provided by the module. It&apos;s recommended to set a distance threshold less than or equal to 5. Similar features provided by other plugins can&apos;t help in this case.
+※The character will travel underneath the terrain in order to keep all actions covert.
+※The character will cast &quot;Occult Return&quot; once a route has been fully travelled.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures-LeftPoints" xml:space="preserve">
                 <source>剩余点位数</source>
@@ -9512,6 +9517,8 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-DistanceTo-Help" xml:space="preserve">
                 <source>设定过大值会因超出移动速度限制而被服务器强行登出。
 ※若网络环境不良，设定值最好不要超过5。</source>
+                <target>An excessively high threshold may lead to disconnection due to the speed detection deployed on the server.
+※It&apos;s recommended to set a value less than or equal to 5 if your network is not reliable.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Help" xml:space="preserve">
                 <source>当宝箱距离小于设置值时，自动发送数据包打开宝箱。</source>
@@ -9524,6 +9531,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-ReturnToOrigPosition" xml:space="preserve">
                 <source>返回原始位置</source>
+                <target>Return To Origin</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelperDescription" xml:space="preserve">
                 <source>辅助游玩“蜃景幻界新月岛”相关副本, 包括快速传送/提醒区域事件、自动标记/开启宝箱等功能</source>
