@@ -9532,6 +9532,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-End" xml:space="preserve">
                 <source>结束了自动寻宝。</source>
+                <target>The looting process has been completed.</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-ReturnToOrigPosition" xml:space="preserve">
                 <source>返回原始位置</source>
