@@ -745,6 +745,12 @@
                 <source>自动宇宙好运道</source>
                 <target>자동 우주 복권</target>
             </trans-unit>
+            <trans-unit id="AutoCountPlayers-DTR-Format-Around" xml:space="preserve">
+                <source>周边：{count}人</source>
+            </trans-unit>
+            <trans-unit id="AutoCountPlayers-DTR-Format-Zone" xml:space="preserve">
+                <source>区域：{count}人</source>
+            </trans-unit>
             <trans-unit id="AutoCountPlayers-DisplayLineWhenTargetingMe" xml:space="preserve">
                 <source>被选中时显示连接线</source>
                 <target>타겟당하면 선을 표시합니다.</target>
@@ -777,10 +783,6 @@
                 <source>周边玩家</source>
                 <target>주변 플레이어</target>
             </trans-unit>
-            <trans-unit id="AutoCountPlayers-PlayersAroundCount" xml:space="preserve">
-                <source>周边人数</source>
-                <target>주변 인원 수</target>
-            </trans-unit>
             <trans-unit id="AutoCountPlayers-PlayersAroundInfo" xml:space="preserve">
                 <source>周边玩家列表</source>
                 <target>주변 플레이어 목록</target>
@@ -792,10 +794,6 @@
             <trans-unit id="AutoCountPlayers-PlayersTargetingMe" xml:space="preserve">
                 <source>正以你为目标的玩家</source>
                 <target>나를 타겟 중인 플레이어</target>
-            </trans-unit>
-            <trans-unit id="AutoCountPlayers-PlayersZoneCount" xml:space="preserve">
-                <source>区域人数</source>
-                <target>인스턴스 인원</target>
             </trans-unit>
             <trans-unit id="AutoCountPlayers-TargetedHistory" xml:space="preserve">
                 <source>被选中历史</source>
@@ -4944,9 +4942,29 @@ ID/연합 레이드 진입 시, 탱커가 자신 한 명뿐이면 자동으로 �
                 <source>自动定时登出</source>
                 <target>자동 로그아웃 예약</target>
             </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AddNearby" xml:space="preserve">
+                <source>添加附近玩家</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AddTargetWithName" xml:space="preserve">
+                <source>添加当前目标：{player}</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AddonTitle" xml:space="preserve">
+                <source>持续追踪玩家一览</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AutoAssignMarker" xml:space="preserve">
+                <source>追踪玩家时自动分配未使用的场景标记</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-AutoOpenWindow" xml:space="preserve">
+                <source>通过右键菜单追踪玩家时自动打开“持续追踪玩家一览”界面</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-ClearAll" xml:space="preserve">
+                <source>清空全部追踪玩家</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-ClearOnZoneChange" xml:space="preserve">
+                <source>切换区域时清空追踪列表</source>
+            </trans-unit>
             <trans-unit id="AutoTrackPlayers-CommandHelp" xml:space="preserve">
-                <source>打开/关闭追踪列表窗口</source>
-                <target>추적 목록 창 열기/닫기</target>
+                <source>打开或关闭“持续追踪玩家一览”界面。</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-ContextMenu-NotToTrack" xml:space="preserve">
                 <source>停止持续追踪</source>
@@ -4956,17 +4974,29 @@ ID/연합 레이드 진입 시, 탱커가 자신 한 명뿐이면 자동으로 �
                 <source>持续追踪</source>
                 <target>추적 기능</target>
             </trans-unit>
+            <trans-unit id="AutoTrackPlayers-Distance" xml:space="preserve">
+                <source>{distance}米</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-DistancePaused" xml:space="preserve">
+                <source>{distance}米 · 已暂停</source>
+            </trans-unit>
             <trans-unit id="AutoTrackPlayers-EmptyHint" xml:space="preserve">
-                <source>暂无追踪目标
-
-右键玩家菜单可添加追踪</source>
-                <target>현재 추적 대상이 없습니다.
-
-플레이어 우클릭 메뉴에서 추적을 추가할 수 있습니다.</target>
+                <source>暂无追踪玩家</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-MarkerOccupied" xml:space="preserve">
+                <source>{marker}（当前：{player}）</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-NearbyEntry" xml:space="preserve">
+                <source>{player}（{distance}米）</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-NoMarker" xml:space="preserve">
-                <source>无</source>
-                <target>없음</target>
+                <source>无场景标记</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-NoMarkerAssigned" xml:space="preserve">
+                <source>未分配标记</source>
+            </trans-unit>
+            <trans-unit id="AutoTrackPlayers-NoNearbyPlayers" xml:space="preserve">
+                <source>附近没有可添加的玩家</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Notification-NotToTrack" xml:space="preserve">
                 <source>停止了对{player}的持续追踪。</source>
@@ -4978,13 +5008,15 @@ ID/연합 레이드 진입 시, 탱커가 자신 한 명뿐이면 자동으로 �
                 <target>{player}를 따라가기가 시작되었습니다. 열린 UI에서 세부 설정을 조정할 수 있습니다.
 ※텍스트 명령어 &quot;{command}&quot;를 입력하면 해당 화면을 다시 열 수 있습니다.</target>
             </trans-unit>
+            <trans-unit id="AutoTrackPlayers-OutOfRange" xml:space="preserve">
+                <source>不在附近</source>
+            </trans-unit>
             <trans-unit id="AutoTrackPlayers-Track" xml:space="preserve">
                 <source>追踪</source>
                 <target>추적</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayersDescription" xml:space="preserve">
-                <source>配置完毕后, 使用场景标记持续追踪当前有效的多个玩家的位置信息</source>
-                <target>설정이 완료되면, 필드 표식을 사용하여 현재 유효한 여러 플레이어의 위치 정보를 지속적으로 추적합니다.</target>
+                <source>配置完毕后，使用本地场景标记持续追踪多名玩家的位置信息。</source>
             </trans-unit>
             <trans-unit id="AutoTrackPlayersTitle" xml:space="preserve">
                 <source>自动追踪玩家</source>
@@ -5694,22 +5726,15 @@ ID/연합 레이드 진입 시, 탱커가 자신 한 명뿐이면 자동으로 �
                 <target>자동 따라가기 개선</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-CommandHelp" xml:space="preserve">
-                <source>打开/关闭自定义辅助职业列表界面</source>
-                <target>사용자 지정 서포트 직업 목록 창 열기/닫기</target>
+                <source>打开或关闭“辅助职业列表”界面。</source>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-DragRealActionIcon" xml:space="preserve">
                 <source>真实技能</source>
                 <target>실제 스킬</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-DragRealActionIcon-Help" xml:space="preserve">
-                <source>拖拽出来的技能图标是否为真实技能
-
-若勾选, 拖拽出来的技能图标为真实技能, 不会随着辅助职业变更而变更
-若未选, 拖拽出来的技能图标为任务指令, 辅助职业变更时也会一并变更</source>
-                <target>드래그로 꺼낸 스킬 아이콘이 실제 스킬인지 여부
-
-체크함: 드래그로 꺼낸 아이콘은 실제 스킬이며 서포트 잡 변경 시에도 변하지 않습니다.
-미체크: 드래그로 꺼낸 아이콘은 매크로 명령이며 서포트 잡 변경 시 함께 변합니다.</target>
+                <source>设置拖拽到热键栏的技能是真实技能还是任务指令。
+※真实技能不会随着辅助职业变更而变化，任务指令则会跟随辅助职业变更而变化。</source>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-ModifySupportJobOrder" xml:space="preserve">
                 <source>调整辅助职业显示顺序</source>
@@ -9133,25 +9158,11 @@ URL: https://uptime.ff14.xin/</target>
                 <source>自动下坐骑</source>
                 <target>스킬 사용시 자동 탈것 하차</target>
             </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-CEHistory" xml:space="preserve">
-                <source>紧急遭遇战历史</source>
-                <target>비상 조우 이력</target>
-            </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-CEHistory-LastTime" xml:space="preserve">
-                <source>上次触发时间</source>
-                <target>마지막 발생 시각</target>
-            </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-CEHistory-Notify" xml:space="preserve">
-                <source>注: 副本 ID 会被复用, 相同的副本 ID 在长时间间隔后不一定为同一个副本, 此处仅为本地记录, 请以实际刷新情况为准</source>
-                <target>참고: 인스턴스 ID는 시스템상 재사용될 수 있어, 동일한 ID라도 시간이 오래 지나면 다른 인스턴스일 수 있습니다. 해당 내역은 로컬에만 기록되므로 실제 갱신 상황을 기준으로 확인해 주세요.</target>
-            </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-InBattle" xml:space="preserve">
-                <source>参加人数: {0} / 进度: {1}%</source>
-                <target>참가 인원: {0} / 진행도: {1}%</target>
+                <source>参加人数：{count}人/进度：{percentage}%</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-Register" xml:space="preserve">
-                <source>剩余时间: {0} 秒</source>
-                <target>남은 시간: {0} 초</target>
+                <source>剩余时间：{seconds}秒</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-WarmUp" xml:space="preserve">
                 <source>准备开始</source>
@@ -9162,28 +9173,19 @@ URL: https://uptime.ff14.xin/</target>
                 <target>이동키 입력 시 자동 이동 중단</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CE" xml:space="preserve">
-                <source>发现了新的紧急遭遇战</source>
-                <target>새로운 비상 조우를 발견했습니다.</target>
+                <source>新的紧急遭遇战出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CEStart" xml:space="preserve">
-                <source>紧急遭遇战已开始</source>
-                <target>비상 조우가 시작되었습니다.</target>
+                <source>紧急遭遇战开始了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-FATE" xml:space="preserve">
-                <source>发现新的危命任务</source>
-                <target>새로운 돌발 임무를 발견했습니다.</target>
+                <source>新的危命任务出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-ForkTower" xml:space="preserve">
-                <source>区域内两歧塔已出现</source>
-                <target>지역 내에 힘의 탑이 출현했습니다.</target>
+                <source>两歧塔出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-MagicPot" xml:space="preserve">
-                <source>发现了新的魔法罐任务</source>
-                <target>돌발 임무가 시작되었습니다.</target>
-            </trans-unit>
-            <trans-unit id="OccultCrescentHelper-CEManager-NotifyCEStarts" xml:space="preserve">
-                <source>通知紧急遭遇战开始</source>
-                <target>비상 조우 시작 알림</target>
+                <source>新的魔法罐任务出现了。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-NotifyEventAppears" xml:space="preserve">
                 <source>通知区域事件出现</source>
@@ -9194,28 +9196,25 @@ URL: https://uptime.ff14.xin/</target>
                 <target>특별 보상</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PBuff-Help" xml:space="preserve">
-                <source>自动使用各辅助职业的长效增益效果技能</source>
-                <target>서포트 직업의 지속 시간이 긴 버프 스킬을 자동으로 사용합니다.</target>
+                <source>使用各辅助职业的长效增益效果技能。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PCE-Help" xml:space="preserve">
-                <source>(&lt;abort&gt;) 寻路至新月岛区域内的紧急遭遇战 / 放弃寻路</source>
-                <target>(&lt;abort&gt;) 초승달 섬 지역 내 비상교전으로 자동 이동 / 자동 이동 중단&quot;</target>
+                <source>寻路至蜃景幻界新月岛内的紧急遭遇战。
+/pdr pce abort 放弃寻路。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PFate-Help" xml:space="preserve">
-                <source>(&lt;abort&gt;) 寻路至新月岛区域内当前完成进度最低的危命任务或魔法罐任务 / 放弃寻路</source>
-                <target>(&lt;abort&gt;) 초승달 섬 지역 내 진행도가 가장 낮은 돌발임무 또는 마법 항아리로 자동 이동 / 자동 이동 중단</target>
+                <source>寻路至蜃景幻界新月岛内当前进度最低的危命任务。
+/pdr pfate abort 放弃寻路。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTP-Help" xml:space="preserve">
-                <source>&lt;索引 / 名称 (大小写不敏感, 部分包含)&gt; 传送至对应的魔路</source>
-                <target>&lt;번호 / 이름 (대소문자 구분 없음, 일부 포함)&gt; 해당하는 목적지로 텔레포합니다.</target>
+                <source>&lt;索引/名称&gt; 传送到指定的魔路。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PTreasure-Help" xml:space="preserve">
-                <source>&lt;路线名称 (大小写不敏感, 部分包含) / abort&gt; 执行指定的自动寻宝路线 / 放弃自动寻宝</source>
-                <target>&lt;루트명(대소문자 구분 없음, 부분 일치 가능) / &lt;abort&gt;&gt; 으로 지정한 자동 트레저 헌트 루트를 실행 / 자동 트레저 헌트를 중지합니다.</target>
+                <source>&lt;路线名称&gt; 执行指定的自动寻宝路线。
+/pdr ptreasure abort 放弃自动寻宝。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-DistanceTo" xml:space="preserve">
-                <source>距离阈值 (m)</source>
-                <target>거리 임계치(m)</target>
+                <source>距离阈值（米）</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Highlight" xml:space="preserve">
                 <source>突出标注</source>
@@ -9226,24 +9225,21 @@ URL: https://uptime.ff14.xin/</target>
                 <target>임무 입장 및 퇴장 명령어 자동 실행</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-AutoEnableDisablePlugins-Help" xml:space="preserve">
-                <source>每次进入或离开新月岛副本时, 自动执行下方配置的指令</source>
-                <target>초승달 섬 임무에 입장하거나 퇴장할 때마다, 아래에 설정된 명령어를 자동으로 실행합니다.</target>
+                <source>每次进入或离开蜃景幻界新月岛时，自动执行下方配置的指令。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-FastUseKnowledgeCrystal" xml:space="preserve">
                 <source>快捷使用知见水晶</source>
                 <target>지식 크리스탈 빠른 사용</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-FastUseKnowledgeCrystal-Help" xml:space="preserve">
-                <source>在知见水晶上显示快捷交互按钮, 以一键使用各辅助职业的长效增益效果技能</source>
-                <target>지식 크리스탈에 퀵 인터랙트 버튼을 표시하고, 클릭 한 번으로 각 서포트 직업의 장시간 지속 버프 스킬을 사용합니다.</target>
+                <source>在知见水晶上新增快捷交互按钮，点击可一键使用各辅助职业的长效增益效果技能。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-HideDutyCommand" xml:space="preserve">
                 <source>隐藏“任务指令”界面</source>
                 <target>&quot;임무용 기술&quot; 창 숨기기</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-HideDutyCommand-Help" xml:space="preserve">
-                <source>隐藏新月岛副本区域中用于显示辅助职业技能的“任务指令”界面</source>
-                <target>초승달 섬 임무 지역에서 서포트 자유직 기술을 표시하는 &quot;임무용 기술&quot; 창 숨기기</target>
+                <source>隐藏蜃景幻界新月岛中用于显示辅助职业技能的“任务指令”界面。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-JoinDutyCommands" xml:space="preserve">
                 <source>进入副本时执行的指令</source>
@@ -9262,12 +9258,10 @@ URL: https://uptime.ff14.xin/</target>
                 <target>초승달 섬 정보 화면 개편</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-ModifyInfoHUD-Help" xml:space="preserve">
-                <source>修改新月岛信息界面, 添加一键延续长效增益效果、打开模块界面、打开地图等原生快捷操作按钮与额外信息显示</source>
-                <target>초승달 섬 정보 창을 수정하여, 장기 지속 강화 효과 원클릭 연장, 모듈 창 열기, 지도 열기 등의 바로가기 버튼과 추가 정보를 표시합니다.</target>
+                <source>修改新月岛信息界面，添加一键延续长效增益效果、打开模块界面与打开地图按钮，并显示额外信息。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-Notification-CrystalNotFound" xml:space="preserve">
-                <source>未发现周围有可用的知见水晶或知见水晶距离过远</source>
-                <target>주변에 사용 가능한 지식 크리스탈이 없거나 거리가 너무 멉니다.</target>
+                <source>未在周围发现知见水晶或知见水晶距离过远。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-PrioritizeMoveTo" xml:space="preserve">
                 <source>优先尝试移动</source>
@@ -9278,32 +9272,28 @@ URL: https://uptime.ff14.xin/</target>
                 <target>&quot;사랑의 노래&quot; 자동 사용</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Bard-OffensiveAria-Help" xml:space="preserve">
-                <source>“攻击之歌”状态效果缺失或剩余时间不超过 20 秒时, 自动尝试使用该技能</source>
-                <target>&quot;사랑의 노래&quot; 상태 효과가 없거나 남은 시간이 20초 이하일 때 자동으로 해당 기술을 사용합니다.</target>
+                <source>“攻击之歌”状态缺失或剩余时间不超过20秒时，自动尝试发动该技能。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageAutoFace" xml:space="preserve">
                 <source>“狂怒”自动面向目标</source>
                 <target>&quot;날뛰기&quot; 사용 시 대상 자동 바라보기</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageAutoFace-Help" xml:space="preserve">
-                <source>使用辅助狂战士的“狂怒”技能时自动面向当前目标</source>
-                <target>서포트 버서커의 &quot;날뛰기&quot; 기술 사용 시 현재 대상을 자동으로 바라봅니다.</target>
+                <source>发动辅助狂战士的“狂怒”技能时自动面向当前目标。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageReplace" xml:space="preserve">
                 <source>替换“狂怒”动画</source>
                 <target>&quot;날뛰기&quot; 모션 교체</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Berserker-RageReplace-Help" xml:space="preserve">
-                <source>使用战士的“裂石飞环”技能动画替换辅助狂战士的“狂怒”技能动画</source>
-                <target>서포트 버서커의 &quot;날뛰기&quot; 기술 모션을 전사의 &quot;스킬명&quot; 모션으로 변경합니다.</target>
+                <source>使用战士的“裂石飞环”技能动画替换辅助狂战士的“狂怒”技能动画。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Monk-PhantomKickNoMove" xml:space="preserve">
                 <source>“踢击”无位移</source>
                 <target>&quot;날아차기&quot; 이동 효과 제거</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-SupportJobManager-Monk-PhantomKickNoMove-Help" xml:space="preserve">
-                <source>使用辅助武僧的“踢击”技能时不再产生任何位移效果</source>
-                <target>서포트 몽크의 &quot;날아차기&quot; 기술 사용 시 이동 효과 제거</target>
+                <source>辅助武僧的“踢击”技能不再产生任何位移效果。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures" xml:space="preserve">
                 <source>自动寻宝</source>
@@ -9311,14 +9301,9 @@ URL: https://uptime.ff14.xin/</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures-Help" xml:space="preserve">
                 <source>自动根据预设路线在区域内搜寻刷新的宝箱。
-
-注：
-	- 需要开启本模块的“自动开启周围宝箱”功能，建议配置 ≤ 5 的距离阈值，不可用其他任何同类插件功能替代。
-	- 搜寻过程中, 将拦截修改上传至服务器的坐标数据包，不会被其他正常游玩的玩家发现。
-	- 单条路线搜寻结束后将自动使用“亚返回”技能回到区域起始地点。</source>
-                <target>본 모듈의 &apos;주변 보물상자 자동 열기&apos; 기능을 활성화해야 하며, 거리 임계값은 ≤5 로 설정하는 것을 권장합니다.
-탐색 과정 중 서버로 전송되는 좌표 데이터 패킷을 차단 및 수정하므로, 정상적으로 플레이하는 다른 유저에게 감지되지 않습니다.
-단일 경로 탐색이 끝나면 자동으로 &apos;데미 데존&apos; 스킬을 사용하여 해당 구역의 시작 지점으로 돌아갑니다.</target>
+※需要开启本模块的“自动开启周围宝箱”功能，不可用其他任何同类插件功能替代。建议设置不大于5的值，
+※搜寻全程在地面以下，不会被其他正常游玩的玩家发现。
+※搜寻结束后，将自动使用“亚返回”回到区域起始地点。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoHuntTresures-LeftPoints" xml:space="preserve">
                 <source>剩余点位数</source>
@@ -9329,24 +9314,20 @@ URL: https://uptime.ff14.xin/</target>
                 <target>주변 보물 자동 개봉</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-DistanceTo-Help" xml:space="preserve">
-                <source>过大的值会因超出瞬间移动速度容忍范围而在尝试打开宝箱时被服务器强行登出下线，若网络环境不良，设置值最好不要大于 5</source>
-                <target>값이 너무 크면 순간이동 속도 허용 범위를 초과하여 보물상자를 열려고 할 때 서버에 의해 강제로 튕길 수 있습니다. 네트워크 환경이 좋지 않다면 설정값을 5 이하로 유지하는 것이 좋습니다.</target>
+                <source>设定过大值会因超出移动速度限制而被服务器强行登出。
+※若网络环境不良，设定值最好不要超过5。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Help" xml:space="preserve">
-                <source>当宝箱距离小于设置值时自动通过发送数据包的方式打开</source>
-                <target>보물상자와의 거리가 설정값보다 가까워지면 데이터 패킷을 전송하여 자동으로 상자를 엽니다.</target>
+                <source>当宝箱距离小于设置值时，自动发送数据包打开宝箱。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-Danger" xml:space="preserve">
-                <source>距离区域起始地点过近, 请远离后并确认周围无人注意再点击开始</source>
-                <target>지역 시작 지점과 너무 가깝습니다. 조금 떨어지고 주변에 사람이 없는 걸 확인한 뒤 &apos;시작&apos;을 클릭해주세요.</target>
+                <source>距离区域起始地点过近，请远离后再开始。</source>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-TreasureManager-AutoOpenTreasure-Notification-End" xml:space="preserve">
-                <source>本轮自动寻宝已结束</source>
-                <target>보물 찾기 종료</target>
+                <source>结束了自动寻宝。</source>
             </trans-unit>
-            <trans-unit id="OccultCrescentHelper-TreasureManager-ReturnToOrigPostion" xml:space="preserve">
+            <trans-unit id="OccultCrescentHelper-TreasureManager-ReturnToOrigPosition" xml:space="preserve">
                 <source>返回原始位置</source>
-                <target>원래 위치로 돌아가기</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelperDescription" xml:space="preserve">
                 <source>辅助游玩“蜃景幻界新月岛”相关副本, 包括快速传送/提醒区域事件、自动标记/开启宝箱等功能</source>
