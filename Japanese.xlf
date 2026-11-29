@@ -8314,9 +8314,11 @@ UI: {0}
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTargetDescription" xml:space="preserve">
                 <source>过量治疗策略</source>
+                <target>過剰治療戦略</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealWarning" xml:space="preserve">
                 <source>警告：阈值高于默认值，可能出现过量治疗。</source>
+                <target>警告：閾値がデフォルト値より高いため、過剰治療となる可能性があります。</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHealTitle" xml:space="preserve">
                 <source>重定向治疗目标</source>
@@ -8324,6 +8326,7 @@ UI: {0}
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRaise-EnableDescription" xml:space="preserve">
                 <source>自动选择陷入无法战斗状态且未处于“复活”状态的队友。</source>
+                <target>戦闘不能状態であり、かつ「復活」状態ではない味方を自動的に選択します。</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRaiseTitle" xml:space="preserve">
                 <source>重定向复活目标</source>
@@ -8331,16 +8334,21 @@ UI: {0}
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRedirectDescription" xml:space="preserve">
                 <source>发动“{action}”时，若当前目标为空或不可用，按规则自动重定向释放目标。</source>
+                <target>「{action}」の発動時、現在の対象が不在または無効である場合、ルールに従って対象が自動的に再設定されます。</target>
             </trans-unit>
             <trans-unit id="HealerHelper-Notification-TargetRedirected" xml:space="preserve">
                 <source>“{action}”的发动对象重定向为{target}。</source>
+                <target>「{action}」の発動対象が{target}に変更されます。</target>
             </trans-unit>
             <trans-unit id="HealerHelper-OrderHelp" xml:space="preserve">
                 <source>顺序：由自身开始，按小队列表由上至下依次检查。
 逆序：由自身开始，按小队列表由下至上依次检查。</source>
+                <target>順方向：自身から開始し、パーティリストを上から下へと順に確認する。
+逆方向：自身から開始し、パーティリストを下から上へと順に確認する。</target>
             </trans-unit>
             <trans-unit id="HealerHelperDescription" xml:space="preserve">
                 <source>配置后，使用治疗、康复、复活或占星术士的出卡等类型技能时，若当前目标为空或不可用，自动重定向发动目标。</source>
+                <target>配置後、回復、リハビリ、蘇生、あるいは占星術師のカード使用といったスキルを使用する際、現在の対象が不在または無効な場合、スキルの発動対象が自動的に別の対象へと切り替わります。</target>
             </trans-unit>
             <trans-unit id="HealerHelperTitle" xml:space="preserve">
                 <source>治疗职业技能优化</source>
@@ -9390,9 +9398,11 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-InBattle" xml:space="preserve">
                 <source>参加人数：{count}人/进度：{percentage}%</source>
+                <target>参加人数：{count}人 / 進捗：{percentage}%</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-Register" xml:space="preserve">
                 <source>剩余时间：{seconds}秒</source>
+                <target>残り時間：{seconds}秒</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-WarmUp" xml:space="preserve">
                 <source>准备开始</source>
@@ -9404,9 +9414,11 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CE" xml:space="preserve">
                 <source>新的紧急遭遇战出现了。</source>
+                <target>新たなクリティカルエンゲージメントが発生しました。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-CEStart" xml:space="preserve">
                 <source>紧急遭遇战开始了。</source>
+                <target>クリティカルエンゲージメントが始まった。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-FATE" xml:space="preserve">
                 <source>新的危命任务出现了。</source>
