@@ -8262,28 +8262,29 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-AutoPlayCardTitle" xml:space="preserve">
                 <source>重定向出卡目标</source>
-                <target>Change card issuance target</target>
+                <target>Redirect Arcana (Astrologian)</target>
             </trans-unit>
             <trans-unit id="HealerHelper-CheckOrder" xml:space="preserve">
                 <source>检查顺序</source>
+                <target>Check Order</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyDispel-EnableDescription" xml:space="preserve">
                 <source>自动选择带有可康复状态的队友。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyDispelTitle" xml:space="preserve">
                 <source>重定向康复目标</source>
-                <target>Redirect the target of Esuna</target>
+                <target>Redirect &quot;Esuna&quot;</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-ActiveHealAction" xml:space="preserve">
                 <source>会被尝试重定向的技能</source>
-                <target>Actions will be redirected while given conditions are met</target>
+                <target>Action To Be Redirected</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-EnableDescription" xml:space="preserve">
                 <source>自动选择体力百分比最低的队友。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-HealThreshold" xml:space="preserve">
                 <source>治疗阈值</source>
-                <target>Healing threshold</target>
+                <target>Healing Threshold</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-HealThresholdHelp" xml:space="preserve">
                 <source>小队中不存在体力百分比低于该阈值的队友时，按过量治疗策略处理。</source>
@@ -8296,7 +8297,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-Prevent" xml:space="preserve">
                 <source>阻止技能释放</source>
-                <target>Prevent casting</target>
+                <target>Block Action</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTargetDescription" xml:space="preserve">
                 <source>过量治疗策略</source>
@@ -8306,14 +8307,14 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHealTitle" xml:space="preserve">
                 <source>重定向治疗目标</source>
-                <target>Healing Target Redirection</target>
+                <target>Redirect Target To Be Healed</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRaise-EnableDescription" xml:space="preserve">
                 <source>自动选择陷入无法战斗状态且未处于“复活”状态的队友。</source>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRaiseTitle" xml:space="preserve">
                 <source>重定向复活目标</source>
-                <target>Redirect the targets to be revived</target>
+                <target>Redirect Target To Be Revived</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRedirectDescription" xml:space="preserve">
                 <source>发动“{action}”时，若当前目标为空或不可用，按规则自动重定向释放目标。</source>
