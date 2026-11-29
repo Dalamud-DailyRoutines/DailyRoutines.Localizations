@@ -9422,12 +9422,15 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-FATE" xml:space="preserve">
                 <source>新的危命任务出现了。</source>
+                <target>新たなF.A.T.E.が発生した。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-ForkTower" xml:space="preserve">
                 <source>两歧塔出现了。</source>
+                <target>フォークタワーが現れた。現れた。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-Notification-MagicPot" xml:space="preserve">
                 <source>新的魔法罐任务出现了。</source>
+                <target>新しいマジックポットクエストが登場しました。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-NotifyEventAppears" xml:space="preserve">
                 <source>通知区域事件出现</source>
@@ -9439,10 +9442,13 @@ UI: {0}
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PBuff-Help" xml:space="preserve">
                 <source>使用各辅助职业的长效增益效果技能。</source>
+                <target>各サポート職の持続時間の長いバフスキルを使用する。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PCE-Help" xml:space="preserve">
                 <source>寻路至蜃景幻界新月岛内的紧急遭遇战。
 /pdr pce abort 放弃寻路。</source>
+                <target>クレセントアイル / 三日月島内の緊急遭遇戦へ向かうルート検索。
+/pdr pce abort ルート検索を中止する。</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PFate-Help" xml:space="preserve">
                 <source>寻路至蜃景幻界新月岛内当前进度最低的危命任务。
