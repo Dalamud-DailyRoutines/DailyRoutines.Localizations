@@ -2154,7 +2154,7 @@ If the status was applied by a combo action, the actual duration would be the se
             </trans-unit>
             <trans-unit id="AutoKeyboundBrawlerDescription" xml:space="preserve">
                 <source>进入“魔光键影”副本后，自动输入词条攻击最近的敌人，优先强化屏障和打断咏唱，并在禁止打字判定期间暂停输入。</source>
-                <target>Automatically type in Keybound Brawler in order to attack the closest enemy while prioritizing barrier reinforcement and cast interruption. Auto typing will be suspended during Letterlocked.</target>
+                <target>Automatically type in Keybound Brawler in order to attack the closest enemy while prioritizing barrier reinforcement and cast interruption. The automation will be paused during Letterlocked.</target>
             </trans-unit>
             <trans-unit id="AutoKeyboundBrawlerTitle" xml:space="preserve">
                 <source>自动游玩魔光键影</source>
@@ -4293,7 +4293,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoResumeQuestRedoDescription" xml:space="preserve">
                 <source>若已有中断的存档，则在登录、退出副本后自动继续游玩昔日重现。</source>
-                <target>Automatically continue progress of New Game+ after logging in or leaving a duty if there is suspended progress available.</target>
+                <target>Automatically resume the New Game+ progress after logging in or leaving a duty if there is a suspended save.</target>
             </trans-unit>
             <trans-unit id="AutoResumeQuestRedoTitle" xml:space="preserve">
                 <source>自动继续昔日重现</source>
@@ -4611,7 +4611,7 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-CurrentCardNotInDeckMessage" xml:space="preserve">
                 <source>当前幻卡未被收录, 已停止自动幻卡回收</source>
-                <target>The selling process has been suspended since the current card is not on the card list.</target>
+                <target>The selling process has been terminated since the current card is not on the card list.</target>
             </trans-unit>
             <trans-unit id="AutoSellCardsDescription" xml:space="preserve">
                 <source>幻卡回收界面出现, 并点击开始后, 自动回收全部的幻卡; 幻卡回收确认界面出现时, 自动点击确认按钮</source>
@@ -5109,9 +5109,11 @@ Auto stance will be disabled in a trial or raid duty, since there are two tank r
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-Distance" xml:space="preserve">
                 <source>{distance}米</source>
+                <target>{distance}m</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-DistancePaused" xml:space="preserve">
                 <source>{distance}米 · 已暂停</source>
+                <target>{distance}m (Paused)</target>
             </trans-unit>
             <trans-unit id="AutoTrackPlayers-EmptyHint" xml:space="preserve">
                 <source>暂无追踪玩家</source>
