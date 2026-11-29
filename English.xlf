@@ -9362,7 +9362,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-CEName-WarmUp" xml:space="preserve">
                 <source>准备开始</source>
-                <target>Ready</target>
+                <target>Preparation Phase</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-InterruptOnMovementInput" xml:space="preserve">
                 <source>接收到移动输入时中断寻路</source>
@@ -9385,11 +9385,11 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-NotifyEventAppears" xml:space="preserve">
                 <source>通知区域事件出现</source>
-                <target>Notify when events are up</target>
+                <target>Events To Be Monitored</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-CEManager-SpecialRewards" xml:space="preserve">
                 <source>特殊奖励</source>
-                <target>Special Rewards</target>
+                <target>Exclusive Drops</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Command-PBuff-Help" xml:space="preserve">
                 <source>使用各辅助职业的长效增益效果技能。</source>
@@ -9415,7 +9415,7 @@ The information will be uploaded to {isGL, select, true {https://xivpf.com/} oth
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-Highlight" xml:space="preserve">
                 <source>突出标注</source>
-                <target>Highlight</target>
+                <target>Targets To Be Highlighted</target>
             </trans-unit>
             <trans-unit id="OccultCrescentHelper-OthersManager-AutoEnableDisablePlugins" xml:space="preserve">
                 <source>自动执行进出副本指令</source>
