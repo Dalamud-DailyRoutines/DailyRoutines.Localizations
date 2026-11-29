@@ -5888,6 +5888,7 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-CommandHelp" xml:space="preserve">
                 <source>打开或关闭“辅助职业列表”界面。</source>
+                <target>to access or hide Better Phantom Job Repertoire.</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-DragRealActionIcon" xml:space="preserve">
                 <source>真实技能</source>
@@ -5896,6 +5897,10 @@ Expires At: {2:yyyy/MM/dd HH:mm:ss}</target>
             <trans-unit id="BetterMKDSupportJobList-DragRealActionIcon-Help" xml:space="preserve">
                 <source>设置拖拽到热键栏的技能是真实技能还是任务指令。
 ※真实技能不会随着辅助职业变更而变化，任务指令则会跟随辅助职业变更而变化。</source>
+                <target>The option determines whether actions to be assigned are immutable.
+
+If enabled, actions will remain as they are, no matter what the current phantom job is.
+If disabled, actions will vary based on the current phantom job, behaving like Duty Actions.</target>
             </trans-unit>
             <trans-unit id="BetterMKDSupportJobList-ModifySupportJobOrder" xml:space="preserve">
                 <source>调整辅助职业显示顺序</source>
