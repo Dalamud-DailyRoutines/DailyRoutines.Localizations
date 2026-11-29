@@ -8270,6 +8270,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyDispel-EnableDescription" xml:space="preserve">
                 <source>自动选择带有可康复状态的队友。</source>
+                <target>Automatically redirect to a party member with cleansable status.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyDispelTitle" xml:space="preserve">
                 <source>重定向康复目标</source>
@@ -8294,6 +8295,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-MainTank" xml:space="preserve">
                 <source>重定向至主要防护职业</source>
+                <target>Automatically redirect to the main tank.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyHeal-OverhealTarget-Prevent" xml:space="preserve">
                 <source>阻止技能释放</source>
@@ -8311,6 +8313,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRaise-EnableDescription" xml:space="preserve">
                 <source>自动选择陷入无法战斗状态且未处于“复活”状态的队友。</source>
+                <target>Automatically redirect to an incapacitated party member who hasn&apos;t received a revival yet.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-EasyRaiseTitle" xml:space="preserve">
                 <source>重定向复活目标</source>
@@ -8321,6 +8324,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-Notification-TargetRedirected" xml:space="preserve">
                 <source>“{action}”的发动对象重定向为{target}。</source>
+                <target>&quot;{action}&quot; has been redirected to {target}.</target>
             </trans-unit>
             <trans-unit id="HealerHelper-OrderHelp" xml:space="preserve">
                 <source>顺序：由自身开始，按小队列表由上至下依次检查。
@@ -8328,6 +8332,7 @@ You could disable any module after finishing the wizard.</target>
             </trans-unit>
             <trans-unit id="HealerHelperDescription" xml:space="preserve">
                 <source>配置后，使用治疗、康复、复活或占星术士的出卡等类型技能时，若当前目标为空或不可用，自动重定向发动目标。</source>
+                <target>Automatically redirect healing actions, revivals actions, Esuna and Arcana (Astrologian) if the initial target is unavailable.</target>
             </trans-unit>
             <trans-unit id="HealerHelperTitle" xml:space="preserve">
                 <source>治疗职业技能优化</source>
