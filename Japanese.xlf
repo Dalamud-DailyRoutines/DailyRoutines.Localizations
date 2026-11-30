@@ -3655,10 +3655,6 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
                 <source>可染家具</source>
                 <target>染色可能な調度品</target>
             </trans-unit>
-            <trans-unit id="AutoPreviewColorsInDye-Filter-Metallic" xml:space="preserve">
-                <source>仅金属</source>
-                <target>メタリックのみ</target>
-            </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-Hint" xml:space="preserve">
                 <source>按 {conflictKey} 打开染剂图鉴</source>
                 <target>{conflictKey}キーで染料カタログを開く</target>
@@ -3690,14 +3686,6 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             <trans-unit id="AutoPreviewColorsInDye-Tag-HousingYes" xml:space="preserve">
                 <source>可染家具</source>
                 <target>染色可能な調度品</target>
-            </trans-unit>
-            <trans-unit id="AutoPreviewColorsInDye-Tag-Metallic" xml:space="preserve">
-                <source>金属光泽</source>
-                <target>メタリック</target>
-            </trans-unit>
-            <trans-unit id="AutoPreviewColorsInDye-Tag-Normal" xml:space="preserve">
-                <source>常规质感</source>
-                <target>通常の質感</target>
             </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-TryOnDye1" xml:space="preserve">
                 <source>试穿染色1</source>
