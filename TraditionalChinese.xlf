@@ -3373,9 +3373,6 @@ XivGear (xivgear.app)</target>
             <trans-unit id="AutoPreviewColorsInDye-Filter-Housing" xml:space="preserve">
                 <source>可染家具</source>
             </trans-unit>
-            <trans-unit id="AutoPreviewColorsInDye-Filter-Metallic" xml:space="preserve">
-                <source>仅金属</source>
-            </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-Hint" xml:space="preserve">
                 <source>按 {conflictKey} 打开染剂图鉴</source>
             </trans-unit>
@@ -3399,12 +3396,6 @@ XivGear (xivgear.app)</target>
             </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-Tag-HousingYes" xml:space="preserve">
                 <source>可染家具</source>
-            </trans-unit>
-            <trans-unit id="AutoPreviewColorsInDye-Tag-Metallic" xml:space="preserve">
-                <source>金属光泽</source>
-            </trans-unit>
-            <trans-unit id="AutoPreviewColorsInDye-Tag-Normal" xml:space="preserve">
-                <source>常规质感</source>
             </trans-unit>
             <trans-unit id="AutoPreviewColorsInDye-TryOnDye1" xml:space="preserve">
                 <source>试穿染色1</source>
