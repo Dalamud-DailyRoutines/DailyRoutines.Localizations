@@ -4597,24 +4597,30 @@ Proceed?</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-CommandHelp" xml:space="preserve">
                 <source>一键批量回收九宫幻卡。</source>
+                <target>to batch sell Triple Triad Cards for MGP.</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-ContextMenu" xml:space="preserve">
                 <source>批量回收幻卡</source>
+                <target>Batch Sell For MGP</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-Notification-DutyUnavailable" xml:space="preserve">
                 <source>当前无法申请进入幻卡对局室。</source>
+                <target>Failed to register for the Triple Triad Battlehall.</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-Notification-MGPLimit" xml:space="preserve">
                 <source>回收所得将超过金碟币持有上限，停止了幻卡回收。</source>
+                <target>The card selling process has been terminated since MGP is about to reach the cap.</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-Notification-NoCards" xml:space="preserve">
                 <source>未持有可回收的九宫幻卡。</source>
+                <target>There&apos;s no sellable Triple Triad Card.</target>
             </trans-unit>
             <trans-unit id="AutoSellCardsDescription" xml:space="preserve">
                 <source>为“幻卡回收”界面新增批量回收功能，可通过新增的“/pdr {command}”指令或九宫幻卡物品的右键菜单项一键批量回收，并移除了回收幻卡时的二次确认界面。</source>
             </trans-unit>
             <trans-unit id="AutoSellCardsTitle" xml:space="preserve">
                 <source>自动回收幻卡</source>
+                <target>Batch Sell Triple Triad Cards For MGP</target>
             </trans-unit>
             <trans-unit id="AutoSendMoney-AddPartyList" xml:space="preserve">
                 <source>添加小队成员</source>
