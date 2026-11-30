@@ -4597,24 +4597,31 @@ F.A.T.E.範囲内で騎乗解除すると、自動的にレベルシンクしま
             </trans-unit>
             <trans-unit id="AutoSellCards-CommandHelp" xml:space="preserve">
                 <source>一键批量回收九宫幻卡。</source>
+                <target>「トリプルトライアドカード」を一括回収</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-ContextMenu" xml:space="preserve">
                 <source>批量回收幻卡</source>
+                <target>トリプルトライアドカードの一括回収</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-Notification-DutyUnavailable" xml:space="preserve">
                 <source>当前无法申请进入幻卡对局室。</source>
+                <target>現在、トリプルトライアド対戦ルームへの参加申請はできません。</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-Notification-MGPLimit" xml:space="preserve">
                 <source>回收所得将超过金碟币持有上限，停止了幻卡回收。</source>
+                <target>回収によって得られる報酬がMGPの所持上限を超えるため、トリプルトライアドカードの回収を停止しました。</target>
             </trans-unit>
             <trans-unit id="AutoSellCards-Notification-NoCards" xml:space="preserve">
                 <source>未持有可回收的九宫幻卡。</source>
+                <target>回収可能なトリプルトライアドカードを所持していません。</target>
             </trans-unit>
             <trans-unit id="AutoSellCardsDescription" xml:space="preserve">
                 <source>为“幻卡回收”界面新增批量回收功能，可通过新增的“/pdr {command}”指令或九宫幻卡物品的右键菜单项一键批量回收，并移除了回收幻卡时的二次确认界面。</source>
+                <target>「カード回収」画面に一括回収機能を追加しました。新たに追加されたコマンド「/pdr {command}」、またはトリプルトライアドカードのサブコマンド（右クリックメニュー）から、ワンクリックで一括回収を行うことができます。また、カード回収時の確認画面は廃止されました。</target>
             </trans-unit>
             <trans-unit id="AutoSellCardsTitle" xml:space="preserve">
                 <source>自动回收幻卡</source>
+                <target>トリプルトライアドカードの自動回収</target>
             </trans-unit>
             <trans-unit id="AutoSendMoney-AddPartyList" xml:space="preserve">
                 <source>添加小队成员</source>
