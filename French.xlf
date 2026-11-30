@@ -4277,13 +4277,43 @@ essaie automatiquement de le rejoindre à intervalles fixes.</target>
             <trans-unit id="AutoRevealKeyboundBrawlerScoresTitle" xml:space="preserve">
                 <source>自动显示魔光键影分数</source>
             </trans-unit>
+            <trans-unit id="AutoSellCards-AlreadyRunning" xml:space="preserve">
+                <source>自动幻卡回收正在进行中。</source>
+            </trans-unit>
             <trans-unit id="AutoSellCards-CommandHelp" xml:space="preserve">
                 <source>自动前往并打开幻卡回收界面, 开始幻卡回收</source>
                 <target>Se rend automatiquement chez l’Acheteur de cartes et vend les cartes.</target>
             </trans-unit>
+            <trans-unit id="AutoSellCards-ContextMenu" xml:space="preserve">
+                <source>批量回收幻卡</source>
+            </trans-unit>
             <trans-unit id="AutoSellCards-CurrentCardNotInDeckMessage" xml:space="preserve">
                 <source>当前幻卡未被收录, 已停止自动幻卡回收</source>
                 <target>Le processus de vente a été suspendu car la carte actuelle n’est pas présente dans la liste des cartes.</target>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-DutyBusy" xml:space="preserve">
+                <source>当前处于副本中或已有任务申请，无法开始自动幻卡回收。</source>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-DutyEntryTimeout" xml:space="preserve">
+                <source>等待进入幻卡对局室超时，已停止自动幻卡回收。</source>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-DutyExitTimeout" xml:space="preserve">
+                <source>未能确认离开幻卡对局室，请检查当前状态。</source>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-DutyRequestFailed" xml:space="preserve">
+                <source>未能提交幻卡对局室申请，已停止自动幻卡回收。</source>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-ExchangeUnavailable" xml:space="preserve">
+                <source>幻卡回收界面不可用，已停止自动幻卡回收。</source>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-NoCards" xml:space="preserve">
+                <source>随身背包中没有九宫幻卡道具。</source>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-PartyLeaderRequired" xml:space="preserve">
+                <source>组队时仅队长可申请进入幻卡对局室。</source>
+            </trans-unit>
+            <trans-unit id="AutoSellCards-PlayerUnavailable" xml:space="preserve">
+                <source>角色当前无法操作，请在战斗、过图或其他交互结束后重试。</source>
             </trans-unit>
             <trans-unit id="AutoSellCardsDescription" xml:space="preserve">
                 <source>幻卡回收界面出现, 并点击开始后, 自动回收全部的幻卡; 幻卡回收确认界面出现时, 自动点击确认按钮</source>
