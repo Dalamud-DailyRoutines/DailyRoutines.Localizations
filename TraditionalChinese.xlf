@@ -6141,6 +6141,9 @@ XivGear (xivgear.app)</target>
                 <source>“/对战技能”命令优化</source>
                 <target>「/PvP技能」指令優化</target>
             </trans-unit>
+            <trans-unit id="BetterPartyFinderFilter-Button" xml:space="preserve">
+                <source>设置/筛选</source>
+            </trans-unit>
             <trans-unit id="BetterPartyFinderFilter-Category-Description" xml:space="preserve">
                 <source>招募描述</source>
                 <target>招募描述</target>
@@ -6197,21 +6200,17 @@ XivGear (xivgear.app)</target>
                 <source>输入的“{input}”无法被解析为正则表达式。</source>
                 <target>輸入的「{input}」無法解析為正規表示式。</target>
             </trans-unit>
+            <trans-unit id="BetterPartyFinderFilter-PageSize" xml:space="preserve">
+                <source>单页招募显示数量</source>
+            </trans-unit>
+            <trans-unit id="BetterPartyFinderFilter-PreciseTimeSort" xml:space="preserve">
+                <source>仅按剩余时间排序招募</source>
+            </trans-unit>
             <trans-unit id="BetterPartyFinderFilterDescription" xml:space="preserve">
-                <source>整合原生多个零散的招募过滤设置界面，并支持多种规则智能化筛选满足要求的招募信息。</source>
-                <target>整合遊戲內多個分散的招募篩選設定介面，並支援依多種規則自動篩選符合條件的招募資訊。</target>
+                <source>整合原生多个零散的招募设置与筛选界面，优化招募列表排序，并支持多种规则智能化筛选满足要求的招募信息。</source>
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilterTitle" xml:space="preserve">
-                <source>更好的招募过滤界面</source>
-                <target>更好的招募過濾界面</target>
-            </trans-unit>
-            <trans-unit id="BetterPartyFinderSortDescription" xml:space="preserve">
-                <source>让队员招募界面内的 升序/降序排列 功能精准按照各招募剩余时间多少排序显示结果</source>
-                <target>讓隊員招募界面內的 升序/降序排列 功能精準按照各招募剩餘時間多少排序顯示結果</target>
-            </trans-unit>
-            <trans-unit id="BetterPartyFinderSortTitle" xml:space="preserve">
-                <source>更好的队员招募升降排序</source>
-                <target>更好的隊員招募升降排序</target>
+                <source>更好的招募设置筛选界面</source>
             </trans-unit>
             <trans-unit id="BetterSoundEffectParamDescription" xml:space="preserve">
                 <source>使系统音效参数 (&lt;se&gt;) 可在任意频道触发; 重复强化音量时，也不再受最多三次的限制</source>
@@ -10552,18 +10551,6 @@ XivGear (xivgear.app)</target>
             <trans-unit id="Overwrite" xml:space="preserve">
                 <source>覆写</source>
                 <target>覆寫</target>
-            </trans-unit>
-            <trans-unit id="PFPageSizeCustomize-DisplayAmount" xml:space="preserve">
-                <source>单页显示数量</source>
-                <target>單頁顯示數量</target>
-            </trans-unit>
-            <trans-unit id="PFPageSizeCustomizeDescription" xml:space="preserve">
-                <source>允许自定义队员招募中单页可显示的招募数量, 上限为单页 100 个招募</source>
-                <target>允許自訂隊員招募中單頁可顯示的招募數量, 上限為單頁 100 個招募</target>
-            </trans-unit>
-            <trans-unit id="PFPageSizeCustomizeTitle" xml:space="preserve">
-                <source>自定义招募板单页显示数量</source>
-                <target>自訂招募板單頁顯示數量</target>
             </trans-unit>
             <trans-unit id="PairModules" xml:space="preserve">
                 <source>可搭配模块</source>
