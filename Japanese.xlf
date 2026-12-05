@@ -8223,6 +8223,12 @@ UI: {0}
                 <source>一般</source>
                 <target>全般</target>
             </trans-unit>
+            <trans-unit id="GenuineBlockFunctionsDescription" xml:space="preserve">
+                <source>完全隐藏黑名单对象、屏蔽名单对象及含屏蔽词的发言，不再以占位提示显示在聊天消息或聊天气泡内。</source>
+            </trans-unit>
+            <trans-unit id="GenuineBlockFunctionsTitle" xml:space="preserve">
+                <source>自动完全隐藏屏蔽发言</source>
+            </trans-unit>
             <trans-unit id="GlamourPlateApplyCommand-CommandHelp" xml:space="preserve">
                 <source>应用指定的投影模板</source>
                 <target>指定したミラージュプレートを適用する</target>
