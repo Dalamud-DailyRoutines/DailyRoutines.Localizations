@@ -5811,6 +5811,9 @@ Date d’expiration : {2:yyyy/MM/dd HH:mm:ss}</target>
                 <source>“/对战技能”命令优化</source>
                 <target>Optimisation de la commande « /pvpaction »</target>
             </trans-unit>
+            <trans-unit id="BetterPartyFinderFilter-Button" xml:space="preserve">
+                <source>设置/筛选</source>
+            </trans-unit>
             <trans-unit id="BetterPartyFinderFilter-Category-Description" xml:space="preserve">
                 <source>招募描述</source>
                 <target>Description du recrutement</target>
@@ -5867,20 +5870,17 @@ Date d’expiration : {2:yyyy/MM/dd HH:mm:ss}</target>
                 <source>输入的“{input}”无法被解析为正则表达式。</source>
                 <target>« {input} » ne peut pas être interprété comme une expression régulière.</target>
             </trans-unit>
+            <trans-unit id="BetterPartyFinderFilter-PageSize" xml:space="preserve">
+                <source>单页招募显示数量</source>
+            </trans-unit>
+            <trans-unit id="BetterPartyFinderFilter-PreciseTimeSort" xml:space="preserve">
+                <source>仅按剩余时间排序招募</source>
+            </trans-unit>
             <trans-unit id="BetterPartyFinderFilterDescription" xml:space="preserve">
-                <source>整合原生多个零散的招募过滤设置界面，并支持多种规则智能化筛选满足要求的招募信息。</source>
+                <source>整合原生多个零散的招募设置与筛选界面，优化招募列表排序，并支持多种规则智能化筛选满足要求的招募信息。</source>
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilterTitle" xml:space="preserve">
-                <source>更好的招募过滤界面</source>
-                <target>Meilleur filtre de recrutement</target>
-            </trans-unit>
-            <trans-unit id="BetterPartyFinderSortDescription" xml:space="preserve">
-                <source>让队员招募界面内的 升序/降序排列 功能精准按照各招募剩余时间多少排序显示结果</source>
-                <target>Permet de trier les recrutements du Party Finder selon la valeur exacte du temps restant.</target>
-            </trans-unit>
-            <trans-unit id="BetterPartyFinderSortTitle" xml:space="preserve">
-                <source>更好的队员招募升降排序</source>
-                <target>Tri amélioré du Party Finder</target>
+                <source>更好的招募设置筛选界面</source>
             </trans-unit>
             <trans-unit id="BetterSoundEffectParamDescription" xml:space="preserve">
                 <source>使系统音效参数 (&lt;se&gt;) 可在任意频道触发; 重复强化音量时，也不再受最多三次的限制</source>
@@ -9858,18 +9858,6 @@ Exemple : pendant le combat contre le boss Doga dans la mission « Tour de Zot �
             </trans-unit>
             <trans-unit id="Overwrite" xml:space="preserve">
                 <source>覆写</source>
-            </trans-unit>
-            <trans-unit id="PFPageSizeCustomize-DisplayAmount" xml:space="preserve">
-                <source>单页显示数量</source>
-                <target>Taille de page</target>
-            </trans-unit>
-            <trans-unit id="PFPageSizeCustomizeDescription" xml:space="preserve">
-                <source>允许自定义队员招募中单页可显示的招募数量, 上限为单页 100 个招募</source>
-                <target>Permet de personnaliser le nombre d’annonces par page dans le Party Finder, jusqu’à un maximum de 100 annonces par page</target>
-            </trans-unit>
-            <trans-unit id="PFPageSizeCustomizeTitle" xml:space="preserve">
-                <source>自定义招募板单页显示数量</source>
-                <target>Personnaliser le nombre d’entrées du Party Finder</target>
             </trans-unit>
             <trans-unit id="PairModules" xml:space="preserve">
                 <source>可搭配模块</source>
