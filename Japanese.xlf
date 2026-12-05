@@ -6198,6 +6198,7 @@ ID/アライアンスに入る際、タンクが自分一人しかいないた�
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilter-Button" xml:space="preserve">
                 <source>设置/筛选</source>
+                <target>設定／絞り込み</target>
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilter-Category-Description" xml:space="preserve">
                 <source>招募描述</source>
@@ -6257,15 +6258,19 @@ ID/アライアンスに入る際、タンクが自分一人しかいないた�
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilter-PageSize" xml:space="preserve">
                 <source>单页招募显示数量</source>
+                <target>1ページあたりの募集表示件数</target>
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilter-PreciseTimeSort" xml:space="preserve">
                 <source>仅按剩余时间排序招募</source>
+                <target>残り時間順のみで募集を並べ替え</target>
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilterDescription" xml:space="preserve">
                 <source>整合原生多个零散的招募设置与筛选界面，优化招募列表排序，并支持多种规则智能化筛选满足要求的招募信息。</source>
+                <target>バラバラに存在していた複数の募集設定や絞り込み画面を統合し、募集リストの並び順を最適化しました。また、多様なルールに基づき、条件を満たす募集情報をスマートに絞り込める機能を備えています。</target>
             </trans-unit>
             <trans-unit id="BetterPartyFinderFilterTitle" xml:space="preserve">
                 <source>更好的招募设置筛选界面</source>
+                <target>より優れた募集設定・絞り込み画面</target>
             </trans-unit>
             <trans-unit id="BetterSoundEffectParamDescription" xml:space="preserve">
                 <source>使系统音效参数 (&lt;se&gt;) 可在任意频道触发; 重复强化音量时，也不再受最多三次的限制</source>
@@ -8225,9 +8230,11 @@ UI: {0}
             </trans-unit>
             <trans-unit id="GenuineBlockFunctionsDescription" xml:space="preserve">
                 <source>完全隐藏黑名单对象、屏蔽名单对象及含屏蔽词的发言，不再以占位提示显示在聊天消息或聊天气泡内。</source>
+                <target>ブラックリストやブロックリストの対象者、およびブロックワードを含む発言を完全に非表示にします。チャットメッセージやチャット吹き出し内に、代替表示（プレースホルダー）が表示されることもなくなります。</target>
             </trans-unit>
             <trans-unit id="GenuineBlockFunctionsTitle" xml:space="preserve">
                 <source>自动完全隐藏屏蔽发言</source>
+                <target>発言を自動的に完全非表示・ブロックする</target>
             </trans-unit>
             <trans-unit id="GlamourPlateApplyCommand-CommandHelp" xml:space="preserve">
                 <source>应用指定的投影模板</source>
